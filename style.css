@@ -1613,3 +1613,87 @@ html {
 
 /* ===== END CINEMATIC HEADER ===== */
 
+/* ===== DAGHIGH BAR PREMIUM NAVIGATION ===== */
+
+/* نوار بالایی */
+.db-topbar {
+  position: relative !important;
+  z-index: 100 !important;
+  border-radius: 18px !important;
+  padding: 10px 14px !important;
+  background: linear-gradient(120deg, #1b3023, #3e593b) !important;
+  border: 1px solid rgba(215,189,128,.55) !important;
+  box-shadow: 0 10px 28px rgba(20,35,22,.18) !important;
+}
+
+/* دکمه منو */
+.db-topbar .db-hamburger > summary {
+  border-radius: 12px !important;
+  box-shadow: 0 5px 14px rgba(0,0,0,.18) !important;
+}
+
+/* پنل منو */
+.db-menu-items {
+  padding: 9px !important;
+  backdrop-filter: blur(18px);
+}
+
+.db-menu-items a {
+  display: block;
+  padding: 13px 15px !important;
+  margin: 4px 0 !important;
+  border-radius: 11px !important;
+  color: #293d2d !important;
+  font-weight: 800 !important;
+  transition: .25s ease !important;
+}
+
+.db-menu-items a:hover {
+  background: #e9eddf !important;
+  color: #e66c1c !important;
+  padding-right: 21px !important;
+}
+
+/* نوار تماس موبایل */
+.db-fixed-contact-bar {
+  padding: 10px 12px !important;
+  gap: 9px !important;
+  box-shadow: 0 -8px 30px rgba(20,35,22,.2) !important;
+}
+
+.db-fixed-contact-bar a {
+  min-height: 46px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border: 1px solid rgba(255,255,255,.2) !important;
+  box-shadow: 0 5px 13px rgba(0,0,0,.15) !important;
+  font-weight: 900 !important;
+  transition: transform .2s ease, filter .2s ease !important;
+}
+
+.db-fixed-contact-bar a:active {
+  transform: scale(.95);
+  filter: brightness(1.12);
+}
+
+/* موبایل */
+@media(max-width:700px) {
+  .db-topbar {
+    border-radius: 14px !important;
+    padding: 8px 10px !important;
+  }
+
+  .db-fixed-contact-bar {
+    gap: 6px !important;
+    padding: 9px 7px !important;
+  }
+
+  .db-fixed-contact-bar a {
+    min-height: 43px !important;
+    font-size: 12px !important;
+    padding: 5px !important;
+  }
+}
+
+/* ===== END PREMIUM NAVIGATION ===== */
