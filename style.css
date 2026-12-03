@@ -1697,3 +1697,95 @@ html {
 }
 
 /* ===== END PREMIUM NAVIGATION ===== */
+
+/* ===== DAGHIGH BAR LUXURY CARDS ===== */
+
+/* ظاهر کلی کارت‌ها */
+.db-service,
+.db-reason,
+.db-coop-card,
+.db-gallery-card,
+.db-van-card {
+  position: relative !important;
+  border: 1px solid rgba(215, 189, 128, .38) !important;
+  border-radius: 20px !important;
+  background: linear-gradient(145deg, #fffef9, #f0f2e8) !important;
+  box-shadow:
+    0 8px 18px rgba(30, 48, 32, .09),
+    0 2px 5px rgba(30, 48, 32, .05) !important;
+  overflow: hidden !important;
+}
+
+/* خط طلایی بالای کارت */
+.db-service::before,
+.db-reason::before,
+.db-coop-card::before,
+.db-van-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 12%;
+  width: 76%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #d7bd80,
+    #f47721,
+    #d7bd80,
+    transparent
+  );
+  z-index: 3;
+}
+
+/* تصاویر کارت‌ها */
+.db-service-photo,
+.db-coop-photo,
+.db-reason-photo {
+  display: block;
+  overflow: hidden;
+  transition: transform .6s ease, filter .6s ease !important;
+}
+
+/* افکت حرکت در کامپیوتر */
+@media (hover: hover) {
+  .db-service:hover,
+  .db-reason:hover,
+  .db-coop-card:hover,
+  .db-van-card:hover {
+    box-shadow:
+      0 20px 38px rgba(30, 48, 32, .17),
+      0 5px 12px rgba(215, 189, 128, .18) !important;
+    border-color: #c9aa67 !important;
+  }
+
+  .db-service:hover .db-service-photo,
+  .db-coop-card:hover .db-coop-photo,
+  .db-reason:hover .db-reason-photo {
+    transform: scale(1.055);
+    filter: saturate(1.12);
+  }
+}
+
+/* عنوان کارت‌ها */
+.db-service h3,
+.db-reason h3,
+.db-coop-card h3,
+.db-van-card h3 {
+  font-weight: 900 !important;
+  letter-spacing: -.3px;
+}
+
+/* موبایل */
+@media(max-width:700px) {
+  .db-service,
+  .db-reason,
+  .db-coop-card,
+  .db-gallery-card,
+  .db-van-card {
+    border-radius: 16px !important;
+    box-shadow: 0 7px 18px rgba(30, 48, 32, .10) !important;
+  }
+}
+
+/* ===== END LUXURY CARDS ===== */
