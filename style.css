@@ -651,3 +651,38 @@ img { max-width: 100%; }
   }
 }
 /* ===== END SAFE FIX ===== */
+/* Smooth Header Slider Transition */
+#dbSlider,
+.db-slider {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.db-slider .db-slide {
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  z-index: 1 !important;
+  transition: opacity 1.5s ease-in-out,
+              visibility 1.5s ease-in-out !important;
+  animation: none !important;
+}
+
+.db-slider .db-slide:first-child {
+  position: relative !important;
+  inset: auto !important;
+}
+
+.db-slider .db-slide.is-active {
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 2 !important;
+}
+
+.db-slider .db-slide:first-child.is-active {
+  position: relative !important;
+  inset: auto !important;
+}
