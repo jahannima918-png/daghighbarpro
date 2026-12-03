@@ -1270,4 +1270,264 @@ body{
 }
 }
 /* پایان بازطراحی ظاهری دقیق بار */
+/* =====================================
+   DAGHIGH BAR - PREMIUM DESIGN 2026
+===================================== */
+
+:root {
+  --db-orange: #f47721;
+  --db-green: #263b2d;
+  --db-olive: #65764b;
+  --db-cream: #f5f3e8;
+  --db-gold: #d7bd80;
+}
+
+/* پس زمینه اصلی */
+body {
+  background:
+    radial-gradient(ellipse at top, #fffdf4 0%, #e9ecdf 65%, #dfe5d6 100%) !important;
+  color: #263b2d !important;
+}
+
+/* محدوده اصلی */
+#wrapper {
+  max-width: 1280px !important;
+}
+
+/* هدر تصاویر */
+#headerbox {
+  border: 3px solid #fff !important;
+  border-radius: 24px !important;
+  overflow: hidden !important;
+  box-shadow: 0 18px 45px rgba(30, 45, 30, .22) !important;
+}
+
+#dbSlider {
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+#dbSlider .db-slide .db-banner-image {
+  transition: transform 1.2s ease !important;
+}
+
+#dbSlider .db-slide.is-active .db-banner-image {
+  transform: scale(1.025);
+}
+
+/* نوار بالایی */
+.db-topbar {
+  filter: drop-shadow(0 8px 14px rgba(35, 45, 30, .13));
+}
+
+/* منوی اصلی */
+.db-topbar .db-hamburger > summary {
+  background: linear-gradient(135deg, #718354, #263b2d) !important;
+  border: 1px solid rgba(255,255,255,.55) !important;
+  transition: .3s ease !important;
+}
+
+.db-topbar .db-hamburger > summary:active {
+  transform: scale(.97);
+}
+
+.db-menu-items {
+  background: rgba(248, 248, 238, .98) !important;
+  border: 1px solid #d8ddc9 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 18px 40px rgba(25, 40, 25, .22) !important;
+  animation: dbMenuIn .25s ease both;
+}
+
+@keyframes dbMenuIn {
+  from { opacity: 0; transform: translateY(-9px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* کارت های اصلی */
+.db-section,
+.about-daghighbar,
+#content > .post {
+  border-radius: 22px !important;
+  border: 1px solid rgba(91, 111, 69, .18) !important;
+  box-shadow: 0 12px 32px rgba(35, 48, 30, .09) !important;
+  transition: box-shadow .3s ease !important;
+}
+
+/* عنوان بخش ها */
+.db-section-head,
+.about-daghighbar .about-head {
+  background: linear-gradient(115deg, #20372a, #526b43 65%, #78885b) !important;
+  border-right: 6px solid var(--db-orange) !important;
+  padding: 25px 28px !important;
+}
+
+/* بدنه بخش ها */
+.db-section-body,
+.about-daghighbar .about-body {
+  background: linear-gradient(145deg, #fff, #fafbf5) !important;
+}
+
+/* کارت خدمات */
+.db-service,
+.db-reason,
+.db-coop-card,
+.db-gallery-card,
+.db-van-card {
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  box-shadow: 0 8px 22px rgba(30, 45, 30, .08) !important;
+  transition: transform .3s ease, box-shadow .3s ease !important;
+}
+
+/* افکت کارت ها */
+@media (hover:hover) {
+  .db-service:hover,
+  .db-reason:hover,
+  .db-coop-card:hover,
+  .db-gallery-card:hover,
+  .db-van-card:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 18px 32px rgba(30, 45, 30, .16) !important;
+  }
+}
+
+/* تصاویر خدمات */
+.db-service-photo,
+.db-coop-photo,
+.db-reason-photo {
+  transition: transform .55s ease !important;
+}
+
+@media (hover:hover) {
+  .db-service:hover .db-service-photo,
+  .db-coop-card:hover .db-coop-photo,
+  .db-reason:hover .db-reason-photo {
+    transform: scale(1.045);
+  }
+}
+
+/* گالری تصاویر */
+.db-gallery-card {
+  min-height: 245px !important;
+  border: 1px solid rgba(255,255,255,.4) !important;
+}
+
+.db-gallery-card:after {
+  background: linear-gradient(
+    180deg,
+    transparent 10%,
+    rgba(15, 27, 18, .86) 100%
+  ) !important;
+}
+
+/* تیتر کارت ها */
+.db-service h3,
+.db-reason h3,
+.db-coop-card h3 {
+  color: #354d34 !important;
+  font-weight: 900 !important;
+}
+
+/* دکمه ها */
+.db-btn,
+.about-cta {
+  background: linear-gradient(135deg, #ff923e, #e45c0c) !important;
+  border: 1px solid rgba(255,255,255,.3) !important;
+  border-radius: 13px !important;
+  box-shadow: 0 7px 18px rgba(230, 99, 20, .22) !important;
+  transition: transform .25s ease, box-shadow .25s ease !important;
+}
+
+.db-btn:active,
+.about-cta:active {
+  transform: scale(.97);
+}
+
+/* کارت های درباره دقیق بار */
+.about-daghighbar .about-point {
+  border-radius: 15px !important;
+  background: linear-gradient(145deg, #fff, #f1f4e9) !important;
+  border: 1px solid #e0e6d5 !important;
+}
+
+/* نوار تماس */
+.db-fixed-contact-bar {
+  background: rgba(31, 48, 36, .97) !important;
+  border-top: 2px solid #d4b775 !important;
+  backdrop-filter: blur(16px) !important;
+}
+
+.db-fixed-contact-bar a {
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #687d52, #344a35) !important;
+}
+
+.db-fixed-contact-bar a:nth-child(3) {
+  background: linear-gradient(145deg, #fa8734, #d95b0c) !important;
+}
+
+/* فوتر */
+.db-site-footer {
+  background: linear-gradient(135deg, #18291e, #354e36) !important;
+  color: #fff !important;
+  border-radius: 24px 24px 0 0 !important;
+  border-top: 3px solid #d4b775 !important;
+  box-shadow: 0 -12px 30px rgba(25, 40, 25, .12) !important;
+}
+
+.db-site-footer a {
+  color: #f4c985 !important;
+}
+
+/* اسکرول نرم */
+html {
+  scroll-behavior: smooth !important;
+}
+
+/* نسخه موبایل */
+@media(max-width:700px) {
+  #wrapper {
+    width: 96% !important;
+    margin: 10px auto !important;
+  }
+
+  .db-section,
+  .about-daghighbar,
+  #content > .post {
+    border-radius: 16px !important;
+    margin-bottom: 20px !important;
+  }
+
+  .db-section-head,
+  .about-daghighbar .about-head {
+    padding: 19px !important;
+  }
+
+  .db-section-body,
+  .about-daghighbar .about-body {
+    padding: 16px !important;
+  }
+
+  .db-gallery-card {
+    min-height: 205px !important;
+  }
+
+  .db-fixed-contact-bar {
+    padding-top: 9px !important;
+  }
+}
+
+/* احترام به تنظیم کاهش حرکت دستگاه */
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* پایان طراحی پریمیوم دقیق بار */
 
