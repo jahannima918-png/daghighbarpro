@@ -1,0 +1,1913 @@
+﻿<blog:PostTemplate>
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title><-BlogAndPostTitle-></title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="content-language" content="fa">
+<meta name="description" content="<-BlogMetaDescription->">
+<meta name="generator" content="blogfa.com">
+<meta name="google-site-verification" content="lIJkxGqSe5-e4m2KytMnuXAP9S8fTx3omM3-bwdCwhg" />
+<meta property="og:title" content="<-AutoPageTitle->">
+<meta property="og:site_name" content="<-BlogTitle->">
+<meta property="og:description" content="<-BlogMetaDescription->">
+<link rel="alternate" type="application/rss+xml" title="<-BlogTitle->" href="<-BlogXmlLink->">
+<link href="https://theme.blogfa.com/default/style.css" type="text/css" rel="stylesheet">
+<script src="https://theme.blogfa.com/public/theme.1.2.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+try {
+cmt_caption[0]="نظرات";
+cmt_caption[1]="نظر بدهيد";
+cmt_caption[2]="يک نظر";
+cmt_caption[3]="نظر";
+cmt_blogid="<-BlogId->";
+} catch(e) {}
+</script>
+
+<style>
+:root{
+ --db-orange:#f47721;
+ --db-orange-dark:#df5d0b;
+ --db-olive:#687343;
+ --db-olive-dark:#4f5a2e;
+ --db-mud:#59634a;
+ --db-mud-dark:#414a35;
+ --db-mud-light:#727d60;
+ --db-ink:#202a35;
+ --db-muted:#66717c;
+ --db-light:#f0f1e7;
+ --db-line:#dfe2d4
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+ margin:0!important;
+ background:var(--db-orange)!important;
+ color:var(--db-ink)!important;
+ font-family:Tahoma,Arial,sans-serif!important;
+ line-height:1.9!important;
+ direction:rtl;
+ padding-bottom:100px!important
+}
+
+a{
+ color:var(--db-orange-dark);
+ text-decoration:none;
+ transition:all .2s ease
+}
+a:hover{color:#a93e00}
+
+#wrapper{
+ max-width:1200px!important;
+ width:94%!important;
+ margin:24px auto!important;
+ background:transparent!important
+}
+
+#headerbox{
+ position:relative!important;
+ overflow:hidden!important;
+ background:#f47721!important;
+ border:3px solid #f4f0df!important;
+ border-radius:30px!important;
+ box-shadow:0 12px 30px rgba(35,40,20,.2)!important;
+ margin-bottom:22px!important;
+ padding:0!important;
+ line-height:0!important
+}
+
+#headerbox:before,
+#headerbox:after{
+ display:none!important;
+ content:none!important
+}
+
+#headerbox .db-banner-link{
+ display:block!important;
+ width:100%!important;
+ margin:0!important;
+ padding:0!important;
+ line-height:0!important
+}
+
+#headerbox .db-banner-image{
+ display:block!important;
+ width:100%!important;
+ height:auto!important;
+ max-width:none!important;
+ object-fit:contain!important;
+ border:0!important;
+ border-radius:0!important;
+ margin:0!important;
+ padding:0!important
+}
+
+#header{
+ display:none!important;
+ min-height:0!important;
+ padding:0!important
+}
+
+#container{
+ display:flex!important;
+ flex-direction:row!important;
+ gap:22px!important;
+ align-items:flex-start!important;
+ width:100%!important;
+ background:transparent!important
+}
+
+#content{
+ float:none!important;
+ order:1;
+ flex:1 1 0!important;
+ width:auto!important;
+ min-width:0!important;
+ background:transparent!important
+}
+
+#sidebar{
+ float:none!important;
+ order:2;
+ flex:0 0 285px!important;
+ width:285px!important;
+ background:transparent!important
+}
+
+.post{
+ background:#fff!important;
+ border:1px solid var(--db-line)!important;
+ border-radius:17px!important;
+ overflow:hidden!important;
+ margin:0 0 22px!important;
+ padding:0!important;
+ box-shadow:0 7px 24px rgba(37,48,58,.045)!important
+}
+
+.post h2{
+ margin:0!important;
+ padding:18px 23px!important;
+ background:#fff!important;
+ border-bottom:1px solid var(--db-line)!important;
+ border-right:5px solid var(--db-olive)!important;
+ font-size:20px!important;
+ font-weight:800!important;
+ line-height:1.7!important
+}
+
+.post h2 a{color:var(--db-ink)!important}
+.post h2 a:hover{color:var(--db-orange-dark)!important}
+
+.postbody{
+ padding:22px 24px!important;
+ background:#fff!important
+}
+
+.postcontent{
+ font-size:14px!important;
+ line-height:2.15!important;
+ overflow-wrap:anywhere
+}
+
+.postcontent img{
+ max-width:100%!important;
+ height:auto!important;
+ border-radius:12px
+}
+
+.postcontent iframe,
+.postcontent video{max-width:100%!important}
+
+.postinfo{
+ padding:12px 22px!important;
+ background:#fafbfc!important;
+ border-top:1px solid var(--db-line)!important;
+ color:#7a838c!important;
+ font-size:11px!important
+}
+
+.postinfo a{color:var(--db-orange-dark)!important}
+
+.posttags{
+ padding-top:12px;
+ font-size:12px;
+ color:var(--db-muted)
+}
+
+.posttags a{
+ display:inline-block;
+ background:var(--db-light);
+ padding:2px 9px;
+ border-radius:20px;
+ margin:3px
+}
+
+.menu,
+.box,
+.profile,
+.custombox{
+ background:#fff!important;
+ border:1px solid var(--db-line)!important;
+ border-radius:16px!important;
+ margin:0 0 17px!important;
+ padding:17px!important;
+ box-shadow:0 7px 22px rgba(37,48,58,.04)!important
+}
+
+.menu ul,
+.box ul{
+ list-style:none!important;
+ margin:0!important;
+ padding:0!important
+}
+
+.menu li,
+.box li{
+ list-style:none!important;
+ border-bottom:1px solid #f0f1f2;
+ padding:8px 2px!important;
+ font-size:13px
+}
+
+.menu li:last-child,
+.box li:last-child{border-bottom:0}
+
+.menu a{
+ display:block;
+ color:var(--db-ink)!important;
+ font-weight:bold
+}
+
+.menu a:before{
+ content:"";
+ display:inline-block;
+ width:6px;
+ height:6px;
+ background:var(--db-olive);
+ border-radius:50%;
+ margin-left:9px;
+ vertical-align:middle
+}
+
+.menu a:hover,
+.box a:hover{
+ color:var(--db-orange-dark)!important;
+ padding-right:4px
+}
+
+.box h6{
+ margin:0 0 10px!important;
+ padding:0 10px 10px!important;
+ border-bottom:2px solid var(--db-light)!important;
+ border-right:4px solid var(--db-olive)!important;
+ color:var(--db-ink)!important;
+ font-size:14px!important;
+ font-weight:800!important
+}
+
+.profile{
+ font-size:13px;
+ line-height:2;
+ color:var(--db-muted)
+}
+
+.profile img{
+ max-width:100%;
+ height:auto;
+ border-radius:12px
+}
+
+.custombox{
+ font-size:13px;
+ line-height:2
+}
+
+.nextandprevious{
+ display:flex;
+ justify-content:space-between;
+ gap:10px;
+ margin:20px 0
+}
+
+.nextandprevious a{
+ display:inline-block;
+ background:var(--db-olive);
+ color:#fff!important;
+ border-radius:9px;
+ padding:8px 14px;
+ font-size:12px;
+ font-weight:bold
+}
+
+.nextandprevious a:hover{background:var(--db-olive-dark)}
+
+.copyright{
+ text-align:center!important;
+ color:#9aa1a8!important;
+ font-size:10px!important;
+ padding:12px!important
+}
+
+.copyright a{color:#9aa1a8!important}
+
+#sidebar .clear,
+#content .clear{clear:both}
+
+::selection{
+ background:var(--db-orange);
+ color:#fff
+}
+
+@media(max-width:800px){
+ #wrapper{
+  width:94%!important;
+  margin:12px auto!important
+ }
+
+ #container{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:15px!important
+ }
+
+ #content{
+  order:1!important;
+  width:100%!important;
+  flex:auto!important
+ }
+
+ #sidebar{
+  order:2!important;
+  width:100%!important;
+  flex:auto!important
+ }
+
+ .post h2{
+  font-size:18px!important;
+  padding:14px 17px!important
+ }
+
+ .postbody{padding:17px!important}
+}
+
+@media(max-width:480px){
+ #wrapper{
+  width:96%!important;
+  margin:8px auto!important
+ }
+
+ #headerbox{border-radius:18px!important}
+ .post{border-radius:13px!important}
+ .post h2{font-size:16px!important}
+ .postbody{padding:14px!important}
+}
+
+/* بخش درباره دقیق بار */
+.about-daghighbar{
+ width:100%!important;
+ min-width:0!important;
+ background:#fff!important;
+ border:1px solid rgba(79,90,46,.18)!important;
+ border-radius:18px!important;
+ overflow:hidden!important;
+ margin:0 0 24px!important;
+ box-shadow:0 12px 30px rgba(35,38,20,.13)!important;
+ color:#263024!important
+}
+
+.about-daghighbar .about-head{
+ background:linear-gradient(125deg,#4f5a2e 0%,#687343 58%,#7b8750 100%)!important;
+ color:#fff!important;
+ padding:24px 28px!important;
+ border-right:5px solid var(--db-olive-dark)!important
+}
+
+.about-daghighbar .about-head h2{
+ margin:0 0 6px!important;
+ font-size:clamp(21px,2.3vw,27px)!important;
+ font-weight:900!important;
+ line-height:1.5!important;
+ color:#fff!important
+}
+
+.about-daghighbar .about-head p{
+ margin:0!important;
+ color:#f4f5eb!important;
+ font-size:14px!important;
+ line-height:1.9!important
+}
+
+.about-daghighbar .about-body{
+ padding:26px 28px 28px!important;
+ background:#fff!important;
+ color:#374034!important;
+ font-size:15px!important;
+ line-height:2.15!important;
+ text-align:right!important;
+ overflow-wrap:anywhere!important
+}
+
+.about-daghighbar .about-body p{
+ margin:0 0 16px!important;
+ color:#374034!important;
+ font-size:inherit!important;
+ line-height:inherit!important
+}
+
+.about-daghighbar .about-body>p:first-child{
+ padding:12px 15px!important;
+ margin-bottom:18px!important;
+ background:#f5f6ef!important;
+ border-right:4px solid var(--db-orange)!important;
+ border-radius:8px!important;
+ color:#4f5a2e!important
+}
+
+.about-daghighbar .about-body h3{
+ font-size:19px!important;
+ line-height:1.7!important;
+ color:#4f5a2e!important;
+ margin:26px 0 12px!important;
+ padding-bottom:8px!important;
+ border-bottom:1px solid #e9ebdf!important
+}
+
+.about-daghighbar .about-points{
+ display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:12px!important;
+ margin:14px 0 22px!important;
+ padding:0!important
+}
+
+.about-daghighbar .about-point{
+ min-width:0!important;
+ background:#f8f9f4!important;
+ border:1px solid #e4e8d8!important;
+ color:#596052!important;
+ border-radius:12px!important;
+ padding:15px 16px!important;
+ font-size:14px!important;
+ line-height:1.95!important
+}
+
+.about-daghighbar .about-point strong{
+ color:#4f5a2e!important;
+ display:block!important;
+ margin:0 0 5px!important;
+ font-size:15px!important;
+ line-height:1.8!important
+}
+
+.about-daghighbar .about-cta{
+ display:inline-flex!important;
+ align-items:center!important;
+ justify-content:center!important;
+ background:var(--db-orange)!important;
+ color:#fff!important;
+ padding:11px 20px!important;
+ border-radius:10px!important;
+ font-weight:bold!important;
+ margin-top:4px!important;
+ line-height:1.7!important;
+ box-shadow:0 5px 12px rgba(244,119,33,.2)!important
+}
+
+.about-daghighbar .about-cta:hover{
+ background:var(--db-orange-dark)!important;
+ color:#fff!important;
+ transform:translateY(-1px)
+}
+
+@media(max-width:800px){
+ .about-daghighbar .about-head{padding:21px 22px!important}
+ .about-daghighbar .about-body{
+  padding:22px!important;
+  font-size:15px!important
+ }
+}
+
+@media(max-width:480px){
+ .about-daghighbar{
+  border-radius:14px!important;
+  margin-bottom:18px!important
+ }
+
+ .about-daghighbar .about-head{
+  padding:17px 18px!important;
+  border-right-width:4px!important
+ }
+
+ .about-daghighbar .about-head h2{font-size:21px!important}
+ .about-daghighbar .about-head p{font-size:12px!important}
+
+ .about-daghighbar .about-body{
+  padding:17px 16px 20px!important;
+  font-size:14px!important;
+  line-height:2.05!important
+ }
+
+ .about-daghighbar .about-body p{margin-bottom:13px!important}
+
+ .about-daghighbar .about-body>p:first-child{
+  padding:10px 12px!important
+ }
+
+ .about-daghighbar .about-body h3{
+  font-size:17px!important;
+  margin:22px 0 10px!important
+ }
+
+ .about-daghighbar .about-points{
+  grid-template-columns:1fr!important;
+  gap:9px!important
+ }
+
+ .about-daghighbar .about-point{
+  padding:12px 13px!important;
+  font-size:13px!important
+ }
+
+ .about-daghighbar .about-point strong{font-size:14px!important}
+ .about-daghighbar .about-cta{width:100%!important}
+}
+
+/* منوی اصلی */
+.db-hamburger{
+ direction:rtl;
+ position:relative;
+ z-index:50;
+ margin:0 0 14px auto;
+ width:max-content;
+ max-width:100%;
+ font-family:Tahoma,Arial,sans-serif
+}
+
+.db-hamburger>summary{
+ list-style:none;
+ cursor:pointer;
+ display:flex;
+ align-items:center;
+ gap:10px;
+ padding:11px 18px;
+ border-radius:12px;
+ background:var(--db-mud);
+ color:#fff;
+ border:1px solid rgba(255,255,255,.4);
+ box-shadow:0 6px 16px rgba(40,45,25,.18);
+ font-size:14px;
+ font-weight:900;
+ user-select:none
+}
+
+.db-hamburger>summary::-webkit-details-marker{display:none}
+
+.db-hamburger>summary:before{
+ content:"☰";
+ font-size:21px;
+ line-height:1;
+ color:#fff
+}
+
+.db-hamburger[open]>summary{background:var(--db-mud-dark)}
+
+.db-menu-items{
+ position:absolute;
+ top:calc(100% + 8px);
+ right:0;
+ min-width:210px;
+ width:max-content;
+ max-width:min(88vw,300px);
+ display:flex;
+ flex-direction:column;
+ align-items:stretch;
+ gap:6px;
+ padding:10px;
+ background:#f7f7ef;
+ border:1px solid rgba(65,74,53,.25);
+ border-radius:14px;
+ box-shadow:0 12px 28px rgba(25,35,20,.22);
+ text-align:right;
+ box-sizing:border-box
+}
+
+.db-hamburger:not([open]) .db-menu-items{display:none}
+
+.db-menu-items a{
+ display:block;
+ width:100%;
+ box-sizing:border-box;
+ padding:10px 13px;
+ border-radius:9px;
+ background:var(--db-mud);
+ color:#fff!important;
+ font-size:13px;
+ font-weight:800;
+ text-decoration:none;
+ white-space:nowrap;
+ text-align:right
+}
+
+.db-menu-items a:hover{
+ background:var(--db-mud-dark);
+ color:#fff!important
+}
+
+.db-menu-items a.db-nav-home{background:var(--db-orange)}
+.db-menu-items a.db-nav-home:hover{background:var(--db-orange-dark)}
+
+.db-contact-submenu{width:100%}
+
+.db-contact-submenu>summary{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:10px;
+ cursor:pointer;
+ list-style:none;
+ width:100%;
+ box-sizing:border-box;
+ padding:10px 13px;
+ border-radius:9px;
+ background:var(--db-mud-dark);
+ color:#fff;
+ font-size:13px;
+ font-weight:800;
+ text-align:right;
+ border:1px solid rgba(255,255,255,.28)
+}
+
+.db-contact-submenu>summary::-webkit-details-marker{display:none}
+.db-contact-submenu>summary:after{content:"⌄";font-size:18px}
+
+.db-contact-options{
+ display:flex;
+ flex-direction:column;
+ gap:6px;
+ padding-top:6px
+}
+
+.db-contact-submenu:not([open]) .db-contact-options{display:none}
+
+.db-contact-options a{
+ display:block;
+ width:100%;
+ box-sizing:border-box;
+ padding:10px 13px;
+ border-radius:9px;
+ background:#eef0e5;
+ color:var(--db-mud-dark)!important;
+ border:1px solid #d9dec9;
+ text-decoration:none;
+ font-size:13px;
+ font-weight:800;
+ text-align:right
+}
+
+.db-contact-options a:hover{background:#e1e6d4}
+
+@media(max-width:480px){
+ .db-hamburger{margin:0 0 10px auto}
+ .db-hamburger>summary{padding:10px 15px}
+ .db-menu-items{
+  min-width:190px;
+  max-width:88vw;
+  right:0
+ }
+}
+
+/* نوار تماس ثابت پایین صفحه: سبز لجنی مدرن */
+.db-fixed-contact-bar{
+ position:fixed!important;
+ z-index:99999!important;
+ right:0!important;
+ bottom:0!important;
+ left:0!important;
+ width:100%!important;
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ direction:rtl!important;
+ margin:0!important;
+ padding:8px max(8px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))!important;
+ background:rgba(65,74,53,.97)!important;
+ border-top:1px solid rgba(255,255,255,.18)!important;
+ box-shadow:0 -8px 28px rgba(28,34,23,.24)!important;
+ backdrop-filter:blur(12px)!important
+}
+
+.db-fixed-contact-bar a{
+ position:relative!important;
+ display:flex!important;
+ flex-direction:column!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:3px!important;
+ min-width:0!important;
+ min-height:66px!important;
+ padding:9px 4px!important;
+ color:#fff!important;
+ text-align:center!important;
+ text-decoration:none!important;
+ font-family:Tahoma,Arial,sans-serif!important;
+ font-size:clamp(10px,2.7vw,14px)!important;
+ font-weight:800!important;
+ line-height:1.65!important;
+ overflow-wrap:anywhere!important;
+ border:1px solid rgba(255,255,255,.13)!important;
+ border-radius:13px!important;
+ background:linear-gradient(145deg,#68745a,#505b43)!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 3px 8px rgba(0,0,0,.12)!important;
+ transition:transform .2s ease,background .2s ease,box-shadow .2s ease!important
+}
+
+.db-fixed-contact-bar a:before{
+ content:"☎";
+ display:block;
+ font-size:17px;
+ line-height:1.2;
+ color:#f7f3df
+}
+
+.db-fixed-contact-bar a:nth-child(2){
+ background:linear-gradient(145deg,#5c684e,#46513b)!important
+}
+
+.db-fixed-contact-bar a:nth-child(3){
+ background:linear-gradient(145deg,#727d60,#58634a)!important
+}
+
+.db-fixed-contact-bar a:hover,
+.db-fixed-contact-bar a:focus{
+ background:var(--db-mud-dark)!important;
+ color:#fff!important;
+ transform:translateY(-2px);
+ box-shadow:0 6px 14px rgba(0,0,0,.2)!important
+}
+
+.db-fixed-contact-bar a:active{transform:scale(.98)}
+
+.db-fixed-contact-bar a span:first-child{
+ font-size:11px!important;
+ font-weight:700!important;
+ color:#e5e9db!important
+}
+
+.db-fixed-contact-bar a span:last-child{
+ font-size:clamp(10px,2.8vw,14px)!important;
+ font-weight:900!important;
+ color:#fff!important
+}
+
+@media(min-width:700px){
+ .db-fixed-contact-bar{
+  left:auto!important;
+  right:max(0px,calc((100% - 1200px)/2))!important;
+  width:min(100%,1200px)!important;
+  padding:9px!important;
+  border-radius:18px 18px 0 0!important
+ }
+
+ .db-fixed-contact-bar a{min-height:62px!important}
+}
+
+@media(max-width:360px){
+ body{padding-bottom:94px!important}
+
+ .db-fixed-contact-bar{
+  padding:6px 5px calc(6px + env(safe-area-inset-bottom))!important;
+  gap:5px!important
+ }
+
+ .db-fixed-contact-bar a{
+  min-height:60px!important;
+  padding:6px 2px!important;
+  border-radius:10px!important
+ }
+
+ .db-fixed-contact-bar a span:first-child{font-size:10px!important}
+ .db-fixed-contact-bar a span:last-child{font-size:10px!important}
+}
+
+@media(prefers-reduced-motion:reduce){
+ *{transition:none!important;scroll-behavior:auto!important}
+}
+
+/* نماد اعتماد الکترونیکی زیر متن حقوق سایت */
+.copyright .db-trust-symbol{display:block!important;width:130px!important;max-width:45vw!important;height:auto!important;margin:12px auto 0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;object-fit:contain!important}
+
+/* افزونه‌های کاربردی دقیق بار */
+.db-section{width:100%;margin:0 0 24px;background:#fff;border:1px solid #dfe2d4;border-radius:18px;overflow:hidden;box-shadow:0 9px 25px rgba(35,38,20,.09);color:#263024}
+.db-section-head{padding:20px 24px;background:linear-gradient(125deg,#4f5a2e,#687343 65%,#7b8750);color:#fff;border-right:5px solid #f47721}
+.db-section-head h2{margin:0 0 4px!important;color:#fff!important;font-size:clamp(20px,2.5vw,26px)!important;font-weight:900!important;line-height:1.6!important}
+.db-section-head p{margin:0;color:#f4f5eb;font-size:13px;line-height:1.9}
+.db-section-body{padding:22px 24px}
+.db-services-grid,.db-reasons-grid,.db-gallery-grid,.db-cooperation-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.db-service,.db-reason,.db-gallery-card,.db-coop-card{min-width:0;padding:17px 15px;border:1px solid #e3e7d9;border-radius:13px;background:#f8f9f4;line-height:1.95}
+.db-service .db-icon,.db-reason .db-icon{display:block;font-size:28px;margin-bottom:5px}
+.db-reason{padding:0!important;overflow:hidden!important}
+.db-reason-photo{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;object-fit:contain!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important}
+.db-reason .db-icon,.db-reason h3,.db-reason p{margin-right:15px!important;margin-left:15px!important}
+.db-reason .db-icon{margin-top:12px!important}
+.db-reason p{padding-bottom:16px!important}
+.db-service h3,.db-reason h3,.db-coop-card h3{margin:0 0 6px!important;color:#4f5a2e!important;font-size:16px!important;font-weight:900!important}
+.db-service p,.db-reason p,.db-coop-card p{margin:0!important;color:#5b6254;font-size:13px;line-height:2}
+.db-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.db-field{min-width:0;display:flex;flex-direction:column;gap:6px}
+.db-field.db-full{grid-column:1/-1}
+.db-field label{font-size:13px;font-weight:800;color:#414a35}
+.db-field input,.db-field select,.db-field textarea{width:100%;min-width:0;padding:12px 13px;border:1px solid #d9dec9;border-radius:9px;background:#fff;color:#263024;font-family:Tahoma,Arial,sans-serif;font-size:14px;line-height:1.7;outline:none}
+.db-field input:focus,.db-field select:focus,.db-field textarea:focus{border-color:#687343;box-shadow:0 0 0 3px rgba(104,115,67,.12)}
+.db-field textarea{min-height:90px;resize:vertical}
+.db-form-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.db-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:0;border-radius:10px;padding:12px 18px;background:#f47721;color:#fff!important;font-family:Tahoma,Arial,sans-serif;font-size:14px;font-weight:900;line-height:1.7;cursor:pointer;text-decoration:none!important;box-shadow:0 5px 12px rgba(244,119,33,.18)}
+.db-btn:hover{background:#df5d0b;color:#fff!important;transform:translateY(-1px)}
+.db-btn-green{background:#687343;box-shadow:0 5px 12px rgba(79,90,46,.16)}.db-btn-green:hover{background:#4f5a2e}
+.db-note{font-size:12px;color:#6b7462;line-height:1.9;margin:12px 0 0}
+.db-gallery-card{min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;background:#414a35;position:relative;overflow:hidden;padding:0!important;border:0!important;box-shadow:0 5px 16px rgba(30,40,25,.12);isolation:isolate}
+.db-gallery-card img{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover!important;display:block;border-radius:0!important;transition:transform .45s ease;z-index:-2}
+.db-gallery-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,14,.02) 15%,rgba(15,22,14,.76) 100%);z-index:-1}
+.db-gallery-card:before{content:none!important;display:none!important}
+.db-gallery-card strong{color:#fff!important;font-size:14px;padding:15px 16px;line-height:1.8;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.db-gallery-card:hover img{transform:scale(1.06)}
+.db-service{padding:0 0 15px!important;overflow:hidden;background:#fff!important;box-shadow:0 4px 13px rgba(35,38,20,.05);transition:transform .25s ease,box-shadow .25s ease}
+.db-service:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(35,38,20,.11)}
+.db-service .db-service-photo{display:block;width:100%;height:145px;object-fit:cover;margin:0 0 12px;border-radius:0!important}
+.db-coop-card{padding:0!important;overflow:hidden;background:#fff!important;box-shadow:0 4px 13px rgba(35,38,20,.06)}
+.db-coop-photo{display:block;width:100%;height:175px;object-fit:cover;margin:0!important;border:0!important;border-radius:0!important}
+.db-coop-content{padding:14px 15px 16px}
+.db-service .db-icon{font-size:22px;margin:0 14px 2px}
+.db-service h3,.db-service p{margin-right:14px!important;margin-left:14px!important}
+.db-track-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.db-track-row input{flex:1 1 220px;min-width:0;padding:12px;border:1px solid #d9dec9;border-radius:9px;font-family:Tahoma,Arial,sans-serif;font-size:14px}
+.db-trust-quote{padding:17px;background:#f8f9f4;border-right:4px solid #f47721;border-radius:10px;color:#4f5a2e;line-height:2;font-weight:700}
+@media(max-width:700px){.db-services-grid,.db-reasons-grid,.db-gallery-grid,.db-cooperation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.db-section-body{padding:17px}.db-section-head{padding:18px}.db-form{grid-template-columns:1fr}.db-field.db-full,.db-form-actions{grid-column:1}}
+@media(max-width:420px){.db-services-grid,.db-reasons-grid,.db-gallery-grid,.db-cooperation-grid{grid-template-columns:1fr}.db-service,.db-reason,.db-gallery-card,.db-coop-card{padding:14px}.db-btn{width:100%}.db-form-actions{display:flex;flex-direction:column}}
+@media(max-width:700px){.db-gallery-card{min-height:190px}.db-service .db-service-photo{height:160px}}
+@media(max-width:420px){.db-gallery-card{min-height:210px}.db-service .db-service-photo{height:175px}}
+@media(max-width:420px){.db-coop-photo{height:190px}}
+
+
+@media(max-width:600px){#db-van-types .db-van-grid{grid-template-columns:1fr!important}#db-van-types .db-van-card a{width:100%}}
+
+/* چیدمان مرتب و خوانای مطالب وبلاگ */
+#content>.post{max-width:100%;margin:0 0 24px!important;border:1px solid #e2e5d8!important;border-radius:18px!important;box-shadow:0 8px 22px rgba(45,55,35,.08)!important}
+#content>.post h2{position:relative;padding:17px 22px 17px 18px!important;background:linear-gradient(90deg,#fff 0%,#f7f8f1 100%)!important;border-right:5px solid #687343!important;border-bottom:1px solid #e8eadf!important;font-size:20px!important;line-height:1.85!important}
+#content>.post h2 a{display:block;color:#414a35!important;text-decoration:none!important}
+#content>.post .postbody{padding:22px 25px!important}
+#content>.post .postcontent{color:#343b32!important;font-size:14px!important;line-height:2.25!important;text-align:justify!important;word-break:normal!important}
+#content>.post .postcontent p{margin:0 0 15px!important}
+#content>.post .postcontent h1,#content>.post .postcontent h2,#content>.post .postcontent h3,#content>.post .postcontent h4{margin:22px 0 12px!important;padding:9px 13px!important;background:#f2f4e9!important;border-right:4px solid #f47721!important;border-radius:7px!important;color:#414a35!important;font-size:16px!important;line-height:1.9!important}
+#content>.post .postcontent ul,#content>.post .postcontent ol{padding-right:25px!important;margin:10px 0 18px!important}
+#content>.post .postcontent li{margin:5px 0!important;padding-right:3px!important}
+#content>.post .postcontent blockquote{margin:18px 0!important;padding:13px 17px!important;background:#f7f8f2!important;border-right:4px solid #687343!important;border-radius:9px!important;color:#505b43!important}
+#content>.post .postcontent img{display:block;max-width:100%!important;height:auto!important;margin:18px auto!important;border-radius:12px!important;box-shadow:0 5px 16px rgba(30,40,25,.10)!important}
+#content>.post .postcontent table{display:block;max-width:100%!important;overflow-x:auto!important;border-collapse:collapse!important;margin:16px 0!important}
+#content>.post .postcontent th,#content>.post .postcontent td{padding:9px 12px!important;border:1px solid #e0e4d7!important}
+#content>.post .postcontent a{color:#bd570e!important;text-decoration:underline;text-underline-offset:3px}
+#content>.post .postinfo{padding:12px 20px!important;background:#f7f8f2!important;border-top:1px solid #e5e8dc!important;line-height:2!important}
+#content>.post .posttags{padding:12px 20px 0!important}
+#content>.post .posttags a{background:#edf0e4!important;color:#4f5a2e!important;border:1px solid #e0e5d5!important}
+#content>.nextandprevious{display:flex!important;justify-content:space-between!important;gap:10px!important;margin:16px 0 24px!important}
+#content>.nextandprevious a{display:inline-block!important;padding:9px 15px!important;background:#4f5a2e!important;color:#fff!important;border-radius:9px!important}
+@media(max-width:600px){#content>.post h2{font-size:17px!important;padding:13px 15px!important}#content>.post .postbody{padding:15px!important}#content>.post .postcontent{font-size:13px!important;line-height:2.15!important;text-align:right!important}#content>.post .postcontent h1,#content>.post .postcontent h2,#content>.post .postcontent h3,#content>.post .postcontent h4{font-size:15px!important;margin:18px 0 10px!important}#content>.post .postinfo{padding:10px 14px!important;font-size:10px!important}}
+
+</style>
+
+<style id="db-topbar-contact-style">
+/* نوار بالایی تا لبه چپ صفحه امتداد دارد */
+.db-topbar{direction:rtl!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;width:100vw!important;margin:0 0 14px calc((100% - 100vw)/2)!important;padding:0!important;position:relative!important;z-index:80!important;min-width:0!important;box-sizing:border-box!important}
+.db-topbar .db-hamburger{margin:0!important;flex:0 1 auto!important}
+.db-rotating-contact{direction:rtl!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;flex:0 0 auto!important;min-width:190px!important;max-width:58%!important;min-height:66px!important;padding:13px 18px!important;margin:0!important;border:2px solid rgba(255,255,255,.95)!important;border-radius:0 16px 16px 0!important;background:linear-gradient(135deg,#75804b,#4f5a2e)!important;color:#fff!important;text-decoration:none!important;box-shadow:0 6px 17px rgba(45,50,25,.25)!important;transition:opacity .38s ease,transform .38s ease,filter .38s ease!important;font-family:Tahoma,Arial,sans-serif!important;transform-origin:left center!important}
+.db-rotating-contact{width:210px!important;min-width:0!important;height:66px!important;min-height:0!important;box-sizing:border-box!important;overflow:hidden!important;contain:layout paint!important;transition:none!important;transform:none!important;filter:none!important}
+.db-rotating-contact.is-changing{opacity:1!important;transform:none!important;filter:none!important}
+.db-office-copy{transition:opacity .3s ease,transform .3s ease!important}
+.db-rotating-contact.is-changing .db-office-copy{opacity:0!important;transform:translateY(6px)!important}
+.db-office-copy{width:110px!important;overflow:hidden!important}
+.db-topbar{height:66px!important;overflow:visible!important}
+.db-phone-icon{display:flex!important;align-items:center!important;justify-content:center!important;width:44px!important;height:44px!important;flex:0 0 44px!important;border-radius:50%!important;background:#f47721!important;color:#fff!important;font-size:23px!important}
+.db-office-copy{display:flex!important;flex-direction:column!important;min-width:0!important;line-height:1.6!important;text-align:right!important}
+.db-office-copy strong{font-size:15px!important;font-weight:900!important;white-space:nowrap!important;color:#fff!important}
+.db-office-copy small{font-size:12px!important;white-space:nowrap!important;color:#f6f3e8!important;direction:ltr!important;text-align:right!important}
+@media(max-width:480px){.db-topbar{gap:7px!important;margin-bottom:12px!important;height:62px!important}.db-rotating-contact{width:174px!important;height:62px!important}.db-office-copy{width:96px!important}.db-topbar .db-hamburger>summary{font-size:12px!important;padding:9px 10px!important;gap:6px!important}.db-rotating-contact{gap:8px!important;padding:10px 12px!important;min-width:174px!important;max-width:60%!important;min-height:62px!important;border-radius:0 14px 14px 0!important}.db-phone-icon{width:39px!important;height:39px!important;flex-basis:39px!important;font-size:20px!important}.db-office-copy strong{font-size:13px!important}.db-office-copy small{font-size:11px!important}}
+@media(prefers-reduced-motion:reduce){.db-rotating-contact,.db-rotating-contact.is-changing{transition:opacity .2s ease!important}}
+/* هم‌اندازه شدن دکمه منو با کادر شماره */
+.db-topbar .db-hamburger{width:210px!important;height:66px!important;max-width:none!important;flex:0 0 auto!important}
+.db-topbar .db-hamburger>summary{box-sizing:border-box!important;width:100%!important;height:66px!important;justify-content:center!important;padding:0 14px!important;font-size:15px!important;border:2px solid rgba(255,255,255,.95)!important;border-radius:16px!important;background:linear-gradient(135deg,#75804b,#4f5a2e)!important;box-shadow:0 6px 17px rgba(45,50,25,.25)!important;white-space:nowrap!important}
+.db-topbar .db-hamburger[open]>summary{background:linear-gradient(135deg,#59634a,#414a35)!important}
+@media(max-width:480px){.db-topbar .db-hamburger{width:174px!important;height:62px!important}.db-topbar .db-hamburger>summary{height:62px!important;font-size:13px!important;padding:0 10px!important;border-radius:14px!important}}
+@media(max-width:370px){.db-topbar .db-hamburger,.db-rotating-contact{width:calc(50% - 4px)!important}}
+</style>
+</head>
+
+<body>
+<div id="wrapper">
+
+<div class="db-topbar"><details class="db-hamburger">
+<summary>منوی اصلی دقیق بار</summary>
+
+<nav class="db-menu-items" aria-label="منوی اصلی دقیق بار">
+<a class="db-nav-home" href="/">خانه</a>
+<a href="/#about-us">درباره ما</a>
+<a href="/#db-services">خدمات حمل‌ونقل</a>
+<a href="/#db-track">پیگیری سفارش</a>
+<a href="/#db-cooperation">همکاری با شرکت‌ها</a>
+<a href="/posts/">عناوین مطالب</a>
+<a href="<-BlogArchiveLink->">آرشیو</a>
+
+<details class="db-contact-submenu" id="db-office-contacts">
+<summary>تماس با ما</summary>
+<div class="db-contact-options" id="contact-phones">
+<a href="tel:02122131629" aria-label="تماس با دفتر شمال">☎ دفتر شمال</a>
+<a href="tel:02144311218" aria-label="تماس با دفتر غرب">☎ دفتر غرب</a>
+<a href="tel:02188015709" aria-label="تماس با دفتر شرق">☎ دفتر شرق</a>
+</div>
+</details>
+</nav>
+</details>
+<a class="db-rotating-contact" href="tel:02122131629" aria-label="تماس با دفتر شمال" aria-live="polite"><span class="db-phone-icon" aria-hidden="true">☎</span><span class="db-office-copy"><strong>دفتر شمال</strong><small>02122131629</small></span></a>
+</div>
+
+<div id="headerbox">
+<div class="db-slider" id="dbSlider">
+<a class="db-banner-link db-slide is-active" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/2b2602_26file-00000000da2481f4985c846925e20b01.png" alt="حمل‌ونقل دقیق بار؛ بار شما، تعهد ما | حمل‌ونقل مطمئن و دقیق">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/72f104_26file-000000002db081f48a6439804ff68eff.png" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/8e5d04_26IMG-20261104-123413-301.jpg" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<div class="db-dots" id="dbDots"></div>
+</div>
+<style>
+#dbSlider{position:relative;direction:ltr;touch-action:pan-y}
+#dbSlider .db-slide{position:absolute!important;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s}
+#dbSlider .db-slide:first-child{position:relative!important}
+#dbSlider .db-slide.is-active{opacity:1;visibility:visible;z-index:1}
+#dbSlider .db-slide .db-banner-image{height:100%!important;object-fit:cover!important}
+#dbSlider .db-slide:first-child .db-banner-image{height:auto!important}
+#dbSlider .db-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px;z-index:3;line-height:0}
+#dbSlider .db-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer;box-shadow:0 0 3px rgba(0,0,0,.5)}
+#dbSlider .db-dots button.is-active{background:#f47721;width:22px;border-radius:6px}
+</style>
+<script>
+(function(){
+var box=document.getElementById('dbSlider');if(!box)return;
+var s=box.querySelectorAll('.db-slide'),d=document.getElementById('dbDots'),i=0,timer,x0=null;
+if(s.length<2){d.style.display='none';return;}
+for(var k=0;k<s.length;k++){(function(n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','اسلاید '+(n+1));b.onclick=function(){go(n);start();};d.appendChild(b);})(k);}
+var dots=d.children;
+function go(n){s[i].classList.remove('is-active');dots[i].classList.remove('is-active');i=(n+s.length)%s.length;s[i].classList.add('is-active');dots[i].classList.add('is-active');}
+function start(){clearInterval(timer);timer=setInterval(function(){go(i+1);},5000);}
+box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(dx<0?i+1:i-1);start();}x0=null;});
+go(0);start();
+})();
+</script>
+</div>
+
+<div id="container">
+<div id="content">
+
+<section class="about-daghighbar" id="about-us">
+<div class="about-head">
+<h2>درباره دقیق بار</h2>
+<p>همراه مطمئن شما در حمل‌ونقل بار</p>
+</div>
+
+<div class="about-body">
+<p><strong>دقیق بار؛ تعهد، اعتماد و دقت در جابه‌جایی بار.</strong></p>
+
+<p>دقیق بار با هدف ارائه خدمات حمل‌ونقل بار و جابه‌جایی مطمئن کالا فعالیت می‌کند. ما باور داریم که در حمل‌ونقل، تنها رساندن بار به مقصد اهمیت ندارد؛ بلکه مسئولیت‌پذیری، خوش‌قولی، دقت در انجام کار و جلب رضایت مشتری نیز بخش مهمی از این مسیر است.</p>
+
+<p>فعالیت ما در حوزه حمل‌ونقل بار با پشتوانه پروانه کسب صادرشده از اتحادیه صنف دارندگان و متصدیان بارکش‌های موتوری و شهری شهرستان تهران انجام می‌شود.</p>
+
+<p>در دقیق بار تلاش می‌کنیم با توجه به نیاز مشتریان، هماهنگی مناسب و رعایت اصول حرفه‌ای حمل‌ونقل، تجربه‌ای مطمئن و رضایت‌بخش برای صاحبان بار فراهم کنیم.</p>
+
+<h3>چرا دقیق بار؟</h3>
+
+<div class="about-points">
+<div class="about-point"><strong>فعالیت دارای مجوز</strong>برخورداری از پروانه کسب مرتبط با فعالیت حمل‌ونقل.</div>
+<div class="about-point"><strong>مسئولیت‌پذیری</strong>توجه به اهمیت بار و اعتماد مشتریان.</div>
+<div class="about-point"><strong>دقت در هماهنگی</strong>تلاش برای برنامه‌ریزی مناسب و انجام منظم امور حمل‌ونقل.</div>
+<div class="about-point"><strong>احترام به مشتری</strong>توجه به نیازها و درخواست‌های مشتریان.</div>
+</div>
+
+<h3>مأموریت ما</h3>
+
+<p>هدف دقیق بار، ارائه خدمات حمل‌ونقل قابل‌اعتماد، ایجاد اطمینان خاطر برای مشتریان و شکل‌دادن به همکاری‌هایی بر پایه صداقت، نظم و مسئولیت‌پذیری است.</p>
+
+<p><strong>اعتماد شما سرمایه ماست.</strong> ما در دقیق بار تلاش می‌کنیم هر سفارش را با دقت، تعهد و احترام به اعتماد مشتری پیگیری کنیم.</p>
+
+<a class="about-cta" href="tel:02188015709" aria-label="تماس تلفنی با دقیق بار: 02188015709">تماس با دقیق بار</a>
+</div>
+</section>
+
+<section class="db-section" id="db-reasons">
+ <div class="db-section-head"><h2>چرا دقیق بار؟</h2><p>تعهد، پاسخ‌گویی و هماهنگی؛ پایه‌های یک همکاری مطمئن</p></div>
+ <div class="db-section-body"><div class="db-reasons-grid">
+  <article class="db-reason"><img class="db-reason-photo" src="https://uploadkon.ir/uploads/6c6802_26file-0000000073e08210809464db8b2ad596-4.png" alt="فعالیت دارای مجوز دقیق بار" loading="lazy"><span class="db-icon">🛡️</span><h3>فعالیت دارای مجوز</h3><p>معرفی شفاف مجوزها و اطلاعات صنفی مرتبط با فعالیت مجموعه.</p></article>
+  <article class="db-reason"><img class="db-reason-photo" src="https://uploadkon.ir/uploads/6ed602_26file-0000000073e08210809464db8b2ad596-3.png" alt="ارتباط روشن با دقیق بار" loading="lazy"><span class="db-icon">🤝</span><h3>ارتباط روشن</h3><p>امکان تماس مستقیم و ثبت توضیحات موردنیاز پیش از حمل.</p></article>
+  <article class="db-reason"><img class="db-reason-photo" src="https://uploadkon.ir/uploads/b13102_26file-0000000073e08210809464db8b2ad596-2.png" alt="هماهنگی زمان حمل بار دقیق بار" loading="lazy"><span class="db-icon">🕒</span><h3>هماهنگی زمان</h3><p>توجه به زمان پیشنهادی بارگیری و شرایط تحویل محموله.</p></article>
+ </div></div>
+</section>
+
+<style>
+/* اسلایدر کارت‌های بسته‌بندی: حرکت خودکار + کشیدن با انگشت */
+#db-packaging{overflow:hidden}
+#db-packaging .db-pack-intro{margin:0 0 18px;color:#62665a;text-align:center}
+#db-packaging .db-pack-window{position:relative;overflow:hidden;direction:ltr;padding:12px 0 22px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#db-packaging .db-pack-window.is-dragging{cursor:grabbing}
+#db-packaging .db-pack-track{display:flex;align-items:stretch;gap:16px;width:max-content;will-change:transform;transform:translate3d(0,0,0);transition:transform .65s cubic-bezier(.22,.75,.25,1)}
+#db-packaging .db-pack-card{direction:rtl;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;flex:0 0 250px;min-height:250px;padding:20px 18px;background:linear-gradient(145deg,#89936b 0%,#596746 48%,#303d2c 100%);border:1px solid #dfe3d2;border-bottom:4px solid var(--db-orange);border-radius:20px;box-shadow:0 9px 24px rgba(35,40,20,.14);text-align:center;transition:transform .3s ease,box-shadow .3s ease;white-space:normal}
+#db-packaging .db-pack-card:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 28%,rgba(255,255,255,.24),transparent 38%),linear-gradient(180deg,rgba(23,32,20,.06) 5%,rgba(18,27,18,.18) 42%,rgba(15,23,16,.92) 100%)}
+#db-packaging .db-pack-card:hover{transform:none;box-shadow:0 9px 24px rgba(35,40,20,.14)}
+#db-packaging .db-pack-icon{position:absolute;inset:0;z-index:-1;display:flex;align-items:center;justify-content:center;width:100%;height:100%;margin:0;border-radius:0;background:transparent;color:rgba(255,255,255,.88);font-size:104px;line-height:1;text-shadow:0 8px 22px rgba(0,0,0,.22)}
+#db-packaging .db-pack-card h3{position:relative;margin:0 0 8px;color:#fff;font-size:17px;line-height:1.8;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+#db-packaging .db-pack-card p{position:relative;margin:0;color:#f3f3e9;font-size:12px;line-height:2;text-shadow:0 1px 5px rgba(0,0,0,.4)}
+#db-packaging .db-pack-note{margin:2px 0 0;padding:12px 15px;background:#f5f1e5;border-right:4px solid var(--db-orange);border-radius:10px;color:#59634a;font-size:12px;line-height:2}
+#db-packaging .db-pack-hint{margin:0 0 8px;text-align:center;color:#858978;font-size:11px}
+@media(max-width:600px){#db-packaging .db-pack-window{padding:10px 0 20px}#db-packaging .db-pack-track{gap:14px}#db-packaging .db-pack-card{flex-basis:255px;min-height:250px;padding:18px 16px}#db-packaging .db-pack-card h3{font-size:16px}#db-packaging .db-pack-icon{font-size:96px}}
+@media(prefers-reduced-motion:reduce){#db-packaging .db-pack-track{transition:none!important}#db-packaging .db-pack-card{transition:none!important}}
+</style>
+<section class="db-section" id="db-packaging">
+ <div class="db-section-head"><h2>خدمات بسته‌بندی کالا</h2><p>آماده‌سازی اصولی محموله برای جابه‌جایی مطمئن‌تر</p></div>
+ <div class="db-section-body">
+  <p class="db-pack-intro">برای محافظت بهتر از کالا در زمان حمل، نوع بسته‌بندی را متناسب با جنس و شرایط محموله انتخاب کنید.</p>
+  <p class="db-pack-hint">برای دیدن خدمات دیگر، کارت‌ها را با انگشت به چپ و راست بکشید</p>
+  <div class="db-pack-window" aria-label="کارت‌های خدمات بسته‌بندی؛ قابل جابه‌جایی با لمس">
+   <div class="db-pack-track">
+    <article class="db-pack-card"><div class="db-pack-icon">📦</div><h3>بسته‌بندی کارتنی</h3><p>چیدمان و آماده‌سازی کالا در کارتن مناسب برای حمل و جابه‌جایی.</p></article>
+    <article class="db-pack-card"><div class="db-pack-icon">🫧</div><h3>ضربه‌گیر و نایلون حباب‌دار</h3><p>پوشش محافظ برای کالاهای حساس و شکستنی در زمان جابه‌جایی.</p></article>
+    <article class="db-pack-card"><div class="db-pack-icon">🛋️</div><h3>بسته‌بندی اثاثیه</h3><p>محافظت از لوازم منزل و وسایل حجیم پیش از بارگیری.</p></article>
+    <article class="db-pack-card"><div class="db-pack-icon">🏪</div><h3>بسته‌بندی کالاهای فروشگاهی</h3><p>آماده‌سازی سفارش‌ها و اقلام فروشگاهی برای ارسال و توزیع.</p></article>
+    <article class="db-pack-card"><div class="db-pack-icon">🏭</div><h3>بسته‌بندی بار صنعتی</h3><p>توجه به ابعاد، وزن و شرایط نگهداری تجهیزات و محموله‌های صنعتی.</p></article>
+    <article class="db-pack-card"><div class="db-pack-icon">🧻</div><h3>سلفون‌پیچی و پوشش محافظ</h3><p>استفاده از پوشش مناسب برای جمع‌کردن و محافظت از بار.</p></article>
+   </div>
+  </div>
+  <p class="db-pack-note">برای اطلاع از امکان ارائه خدمات بسته‌بندی متناسب با نوع بار، پیش از ثبت سفارش با دفتر دقیق بار تماس بگیرید.</p>
+ </div>
+</section>
+<script>
+(function(){
+ var root=document.getElementById('db-packaging');
+ if(!root || root.dataset.sliderReady==='1') return;
+ root.dataset.sliderReady='1';
+ var win=root.querySelector('.db-pack-window'), track=root.querySelector('.db-pack-track');
+ if(!win || !track) return;
+ var cards=Array.prototype.slice.call(track.children), index=0, startX=0, lastX=0, dragging=false;
+ function step(){var card=cards[0];return card ? card.getBoundingClientRect().width + (parseFloat(getComputedStyle(track).gap)||0) : 0;}
+ function paint(animate){var w=win.clientWidth, c=cards[0]?cards[0].getBoundingClientRect().width:0;track.style.transition=animate?'transform .3s ease':'none';track.style.transform='translate3d('+((w-c)/2-index*step())+'px,0,0)';}
+ function move(delta){index=Math.max(0,Math.min(cards.length-1,index+delta));paint(true);}
+ win.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse' && e.button!==0)return;dragging=true;startX=e.clientX;lastX=startX;win.classList.add('is-dragging');});
+ win.addEventListener('pointermove',function(e){if(dragging)lastX=e.clientX;});
+ function finish(){if(!dragging)return;dragging=false;win.classList.remove('is-dragging');var dx=lastX-startX;if(Math.abs(dx)>35)move(dx<0?1:-1);else paint(true);}
+ win.addEventListener('pointerup',finish);win.addEventListener('pointercancel',finish);win.addEventListener('lostpointercapture',finish);
+ window.addEventListener('resize',function(){paint(false);});
+ paint(false);
+})();
+</script>
+
+<section class="db-section" id="db-cooperation">
+ <div class="db-section-head"><h2>همکاری با شرکت‌ها و کسب‌وکارها</h2><p>برای درخواست همکاری مستمر، اطلاعات اولیه خود را ارسال کنید.</p></div>
+ <div class="db-section-body"><div class="db-cooperation-grid">
+  <article class="db-coop-card"><img class="db-coop-photo" src="https://uploadkon.ir/uploads/00d002_26file-00000000991881f48cd1546ea2c78f1d-4.png" alt="فروشگاه‌ها و مراکز پخش" loading="lazy"><div class="db-coop-content"><h3>🏪 فروشگاه‌ها و مراکز پخش</h3><p>هماهنگی درخواست‌های حمل کالا و توزیع بار.</p></div></article>
+  <article class="db-coop-card"><img class="db-coop-photo" src="https://uploadkon.ir/uploads/e6e902_26file-00000000991881f48cd1546ea2c78f1d-3.png" alt="کارخانه‌ها و انبارها" loading="lazy"><div class="db-coop-content"><h3>🏭 کارخانه‌ها و انبارها</h3><p>بررسی نیازهای حمل محموله‌های تجاری و صنعتی.</p></div></article>
+  <article class="db-coop-card"><img class="db-coop-photo" src="https://uploadkon.ir/uploads/562602_26file-00000000991881f48cd1546ea2c78f1d-2.png" alt="رانندگان و ناوگان" loading="lazy"><div class="db-coop-content"><h3>🚚 رانندگان و ناوگان</h3><p>ثبت درخواست آشنایی و بررسی امکان همکاری.</p></div></article>
+ </div>
+ </div>
+</section>
+
+<section class="db-section" id="db-van-types">
+ <div class="db-section-head"><h2>باربری با نیسان و خاور</h2><p>از بارهای سبک و روزمره تا محموله‌های حجیم؛ انتخاب خودروی مناسب با نیاز شما</p></div>
+ <div class="db-section-body">
+  <div class="db-van-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px">
+   <article class="db-van-card" style="min-width:0;overflow:hidden;background:#fff;border:1px solid #e2e4d9;border-radius:16px;box-shadow:0 7px 20px rgba(35,38,20,.08)">
+    <img src="https://uploadkon.ir/uploads/0e9302_26file-0000000046c881f4aea82ee175a85883-2.png" alt="نیسان باربری با نشان حمل‌ونقل دقیق بار" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover">
+    <div style="padding:18px"><h3 style="margin:0 0 8px;color:#4f5a2e;font-size:19px">باربری با نیسان</h3><p style="margin:0 0 12px;line-height:2;color:#62665a">مناسب حمل بارهای سبک و متوسط، بارهای فروشگاهی، لوازم و محموله‌های شهری و بین‌شهری؛ با امکان هماهنگی نیسان روباز یا مسقف.</p><a class="db-btn" href="tel:02122131629">☎ تماس برای هماهنگی</a></div>
+   </article>
+   <article class="db-van-card" style="min-width:0;overflow:hidden;background:#fff;border:1px solid #e2e4d9;border-radius:16px;box-shadow:0 7px 20px rgba(35,38,20,.08)">
+    <img src="https://uploadkon.ir/uploads/430b02_26file-0000000046c881f4aea82ee175a85883-3.png" alt="خاور باربری با نشان حمل‌ونقل دقیق بار" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover">
+    <div style="padding:18px"><h3 style="margin:0 0 8px;color:#4f5a2e;font-size:19px">باربری با خاور</h3><p style="margin:0 0 12px;line-height:2;color:#62665a">مناسب حمل اثاثیه، کالاهای حجیم، بارهای تجاری و تجهیزات؛ با هماهنگی خاور مسقف یا روباز متناسب با نوع محموله.</p><a class="db-btn" href="tel:02144311218">☎ تماس برای هماهنگی</a></div>
+   </article>
+  </div>
+  <p style="margin:14px 0 0;color:#687343;font-size:13px;line-height:2">برای انتخاب خودرو و هماهنگی مسیر، با دفترهای دقیق بار تماس بگیرید.</p>
+ </div>
+</section>
+
+
+
+
+<section class="db-section" id="db-services">
+ <div class="db-section-head"><h2>خدمات حمل‌ونقل دقیق بار</h2><p>راهکار مناسب برای جابه‌جایی بار، متناسب با نیاز شما</p></div>
+ <div class="db-section-body"><div class="db-services-grid">
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/a6a204_26file-000000000db08211ab91cdbabae5380c-2.png" alt="کامیون حمل بار در مسیر جاده" loading="lazy"><span class="db-icon">🏙️</span><h3>حمل بار شهری</h3><p>هماهنگی حمل محموله درون‌شهری برای اشخاص و کسب‌وکارها.</p></article>
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/322104_26file-000000000db08211ab91cdbabae5380c-4.png" alt="کامیون باری در مسیر بین‌شهری" loading="lazy"><span class="db-icon">🛣️</span><h3>حمل بار بین‌شهری</h3><p>ثبت درخواست جابه‌جایی بار میان شهرها و بررسی شرایط مسیر.</p></article>
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/dee004_26file-000000000db08211ab91cdbabae5380c-5.png" alt="انبار کالا و محموله‌های تجاری" loading="lazy"><span class="db-icon">🏭</span><h3>بار تجاری و صنعتی</h3><p>هماهنگی حمل کالا، تجهیزات و محموله‌های تجاری با توجه به مشخصات بار.</p></article>
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/442704_26IMG-20261104-115718-880-3.jpg" alt="آماده‌سازی و جابه‌جایی محموله‌ها" loading="lazy"><span class="db-icon">📦</span><h3>بار عمده و سازمانی</h3><p>دریافت درخواست حمل برای فروشگاه‌ها، انبارها و کسب‌وکارها.</p></article>
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/e00c04_26IMG-20261104-115718-880-5.jpg" alt="خودروی باری مناسب حمل محموله" loading="lazy"><span class="db-icon">🚚</span><h3>انتخاب خودروی مناسب</h3><p>بررسی نوع، وزن، حجم و شرایط بار برای پیشنهاد وسیله نقلیه مناسب.</p></article>
+  <article class="db-service"><img class="db-service-photo" src="https://uploadkon.ir/uploads/29b004_26IMG-20261104-115718-880-2.jpg" alt="محموله و تجهیزات حمل‌ونقل" loading="lazy"><span class="db-icon">🤝</span><h3>هماهنگی حمل اختصاصی</h3><p>امکان ثبت توضیحات ویژه و هماهنگی درباره زمان بارگیری و تخلیه.</p></article>
+ </div></div>
+</section>
+
+
+
+
+
+
+
+
+
+
+<section class="db-section" id="db-gallery">
+ <div class="db-section-head"><h2>گالری خدمات و ناوگان</h2><p>تصاویر حمل‌ونقل، بارگیری و جابه‌جایی محموله‌ها</p></div>
+ <div class="db-section-body"><div class="db-gallery-grid">
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/438304_26IMG-20261104-121159-043.jpg" alt="کامیون حمل بار" loading="lazy"><strong>خودروهای حمل بار</strong></div>
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/bc4504_26IMG-20261104-121159-078.jpg" alt="بارگیری و جابه‌جایی کالا" loading="lazy"><strong>بارگیری و تخلیه</strong></div>
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/30d804_26IMG-20261104-121159-130.jpg" alt="انبار و محموله‌های صنعتی" loading="lazy"><strong>حمل بار صنعتی</strong></div>
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/9be504_26IMG-20261104-121159-200.jpg" alt="حمل بار در جاده" loading="lazy"><strong>حمل بین‌شهری</strong></div>
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/068f04_26IMG-20261104-121158-755.jpg" alt="ناوگان خودروهای باری" loading="lazy"><strong>ناوگان همکاران</strong></div>
+  <div class="db-gallery-card"><img src="https://uploadkon.ir/uploads/1c4302_26Screenshot-20261102-121603-ChatGPT-2.png" alt="محموله‌های آماده ارسال" loading="lazy"><strong>همکاری با کسب‌وکارها</strong></div>
+ </div><p class="db-note">این‌ها تصاویر آرشیوی مرتبط با حمل‌ونقل هستند، نه عکس‌های اختصاصی ناوگان دقیق بار. اگر عکس‌های واقعی مجموعه را بفرستید، می‌توانیم آن‌ها را جایگزین کنیم.</p></div>
+</section>
+
+<section class="db-section" id="db-track">
+ <div class="db-section-head"><h2>پیگیری سفارش</h2><p>کد سفارش خود را برای پیگیری به پشتیبانی ارسال کنید.</p></div>
+ <div class="db-section-body"><form data-db-track-form>
+  <div class="db-track-row"><input name="tracking" required placeholder="کد پیگیری سفارش" aria-label="کد پیگیری سفارش"><button class="db-btn db-btn-green" type="submit">🔎 درخواست پیگیری</button></div>
+ </form><p class="db-note">توجه: این نسخه به سامانه ثبت و ذخیره سفارش‌ها متصل نیست و وضعیت بار را خودکار نمایش نمی‌دهد؛ کد پیگیری پس از کپی، در گفت‌وگوی روبیکا با آیدی @Zendigy قابل ارسال است.</p></div>
+</section>
+
+
+
+<section class="db-section" id="db-feedback">
+ <div class="db-section-head"><h2>نظر و تجربه مشتریان</h2><p>تجربه واقعی خود را با دقیق بار به اشتراک بگذارید.</p></div>
+ <div class="db-section-body"><div class="db-trust-quote">اعتماد با تجربه واقعی ساخته می‌شود. پس از انجام حمل، خوشحال می‌شویم نظر و پیشنهاد شما را دریافت کنیم.</div><p style="margin:14px 0 0"><a rel="nofollow" class="db-btn db-btn-green" href="https://rubika.ir/Zendigy" target="_blank">✍️ ارسال نظر در روبیکا</a></p><p class="db-note">برای حفظ اعتماد، فقط دیدگاه‌های واقعی مشتریان را با اجازه آن‌ها در این بخش منتشر کنید.</p></div>
+</section>
+
+<BLOGFA>
+<div class="post">
+<h2><a href="<-PostLink->"><-PostTitle-></a></h2>
+
+<div class="postbody">
+<div class="postcontent">
+<-PostContent->
+<div class="clear"></div>
+</div>
+
+<BlogExtendedPost><a href="<-PostLink->">ادامه نوشته</a></BlogExtendedPost>
+
+<BlogPostTagsBlock>
+<div class="posttags">
+<span>برچسب‌ها: </span>
+<BlogPostTags separator=", "><a href="<-TagLink->"><-TagName-></a></BlogPostTags>
+</div>
+</BlogPostTagsBlock>
+</div>
+
+<div class="postinfo">
+<a href="<-PostLink->">+</a>
+نوشته شده در <-PostDate-> ساعت <-PostTime-> توسط <-PostAuthor->
+<BlogComment>&nbsp;|&nbsp;<span dir="rtl" comment-for="<-PostId->"></span></BlogComment>
+<div class="clear"></div>
+</div>
+</div>
+</BLOGFA>
+
+<BlogNextAndPreviousBlock>
+<div class="nextandprevious">
+<BlogPreviousPageBlock><a href="<-BlogPreviousPageLink->" class="previouslink">مطالب جدیدتر</a></BlogPreviousPageBlock>
+<BlogNextPageBlock><a href="<-BlogNextPageLink->" class="nextlink">مطالب قدیمی‌تر</a></BlogNextPageBlock>
+<div class="clear"></div>
+</div>
+</BlogNextAndPreviousBlock>
+
+</div>
+
+<div id="sidebar">
+<BlogProfile>
+<div class="profile">
+<BlogPhoto><img src="<-BlogPhotoLink->"></BlogPhoto>
+<-BlogAbout->
+</div>
+</BlogProfile>
+
+<div class="menu">
+<ul>
+<BlogProfileLinkBlock><li><a href="<-BlogProfileLink->">پروفایل مدیر وبلاگ</a></li></BlogProfileLinkBlock>
+<BlogEmailBlock><li><a href="mailto:<-BlogEmail->">پست الکترونیک</a></li></BlogEmailBlock>
+</ul>
+</div>
+
+<BlogLinkDumpBlock>
+<div class="box">
+<h6>پیوندهای روزانه</h6>
+<ul>
+<BlogLinkDump><li><a href="<-LinkUrl->" target="_blank" title="<-LinkDescription->"><-LinkTitle-></a></li></BlogLinkDump>
+<li><a href="/links" onclick="return openlinks();">آرشیو پیوندهای روزانه</a></li>
+</ul>
+</div>
+</BlogLinkDumpBlock>
+
+<BlogArchiveBlock>
+<div class="box">
+<h6>نوشته‌های پیشین</h6>
+<ul><BlogArchive><li><a href="<-ArchiveLink->"><-ArchiveTitle-></a></li></BlogArchive></ul>
+</div>
+</BlogArchiveBlock>
+
+<BlogCategoriesBlock>
+<div class="box">
+<h6>آرشیو موضوعی</h6>
+<ul><BlogCategories><li><a href="<-CategoryLink->"><-CategoryName-></a></li></BlogCategories></ul>
+</div>
+</BlogCategoriesBlock>
+
+<BlogTagsBlock>
+<div class="box">
+<h6>برچسب‌ها</h6>
+<ul><BlogTags><li><a href="<-TagLink->"><-TagName-></a> <i>(<-TagCount->)</i></li></BlogTags></ul>
+</div>
+</BlogTagsBlock>
+
+<BlogAuthorsBlock>
+<div class="box">
+<h6>نویسندگان</h6>
+<ul><BlogAuthors><li><a href="<-AuthorLink->"><-AuthorName-></a></li></BlogAuthors></ul>
+</div>
+</BlogAuthorsBlock>
+
+<BlogLinksBlock>
+<div class="box">
+<h6>پیوندها</h6>
+<ul><BlogLinks><li><a href="<-LinkUrl->" target="_blank"><-LinkTitle-></a></li></BlogLinks></ul>
+</div>
+</BlogLinksBlock>
+
+<div class="custombox"><-BlogCustomHtml-><div class="clear"></div></div>
+
+<div class="copyright">
+تمامی حقوق این سایت متعلق به شرکت دقیق بار می‌باشد و هرگونه کپی‌برداری پیگرد قانونی دارد.
+<img class="db-trust-symbol" src="https://uploadkon.ir/uploads/c1b727_26enamad-icon-text-color-blue-1024-768x768.png" alt="نماد اعتماد الکترونیکی">
+</div>
+</div>
+
+<div class="clear"></div>
+</div>
+</div>
+
+<!-- نوار تماس ثابت پایین صفحه -->
+<div class="db-fixed-contact-bar" role="navigation" aria-label="تماس مستقیم با دفاتر دقیق بار">
+<a href="tel:02122131629" aria-label="تماس مستقیم با دفتر شمال"><span>☎ تماس مستقیم</span><span>دفتر شمال</span></a>
+<a href="tel:02144311218" aria-label="تماس مستقیم با دفتر غرب"><span>☎ تماس مستقیم</span><span>دفتر غرب</span></a>
+<a href="tel:02188015709" aria-label="تماس مستقیم با دفتر شرق"><span>☎ تماس مستقیم</span><span>دفتر شرق</span></a>
+</div>
+
+
+<script>
+(function(){
+ var rubikaUrl='https://web.rubika.ir';
+ var rubikaAppUrl='intent://#Intent;package=app.rbmain.a;S.browser_fallback_url=https%3A%2F%2Fweb.rubika.ir;end';
+ function val(form,name){var el=form.elements[name];return el&&el.value?el.value.trim():'—';}
+ function openRubikaWithText(message){
+  function launchRubika(){
+   var ua=navigator.userAgent||'';
+   if(/Android/i.test(ua)){window.location.href=rubikaAppUrl;}
+   else{window.open(rubikaUrl,'_blank');}
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(launchRubika).catch(function(){window.prompt('متن درخواست کپی شود؛ سپس در روبیکا برای @Zendigy ارسال کنید:',message);launchRubika();});}
+  else{window.prompt('متن درخواست کپی شود؛ سپس در روبیکا برای @Zendigy ارسال کنید:',message);launchRubika();}
+ }
+ function sendForm(form,title){
+  var fields=Array.prototype.slice.call(form.querySelectorAll('input,select,textarea'));
+  var lines=['سلام، درخواست جدید از وب‌سایت حمل‌ونقل دقیق بار','نوع درخواست: '+title];
+  fields.forEach(function(el){if(el.name&&el.value&&el.type!=='submit'){var label='';var lab=form.querySelector('label[for="'+el.id+'"]');if(lab)label=lab.textContent.replace('*','').trim();else label=el.name;lines.push(label+': '+el.value.trim());}});
+  openRubikaWithText(lines.join('\n'));
+ }
+ document.querySelectorAll('form[data-db-wa-form="cooperation"]').forEach(function(form){form.addEventListener('submit',function(e){e.preventDefault();if(!form.reportValidity())return;sendForm(form,'درخواست همکاری');});});
+ document.querySelectorAll('form[data-db-track-form]').forEach(function(form){form.addEventListener('submit',function(e){e.preventDefault();if(!form.reportValidity())return;var code=val(form,'tracking');var msg='سلام، برای پیگیری سفارش حمل بار پیام می‌دهم. کد پیگیری: '+code;openRubikaWithText(msg);});});
+})();
+</script>
+
+
+<style>
+/* کارت‌های تصویری بزرگ‌تر با قاب سفید؛ گالری خدمات و ناوگان */
+#db-gallery .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-gallery .db-gallery-grid{gap:16px!important;align-items:stretch!important}
+#db-gallery .db-gallery-card{position:relative!important;display:flex!important;min-width:0!important;width:100%!important;aspect-ratio:4/3!important;min-height:0!important;height:auto!important;overflow:hidden!important;padding:0!important;border:4px solid #fff!important;border-radius:18px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.16),0 0 0 1px rgba(79,90,46,.12)!important;isolation:isolate!important}
+#db-gallery .db-gallery-card img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;margin:0!important;padding:0!important;border:0!important;border-radius:12px!important;z-index:-2!important;transition:transform .35s ease!important}
+#db-gallery .db-gallery-card:after{content:""!important;display:block!important;position:absolute!important;inset:0!important;border-radius:12px!important;background:linear-gradient(180deg,rgba(15,22,14,0) 42%,rgba(15,22,14,.78) 100%)!important;z-index:-1!important}
+#db-gallery .db-gallery-card strong{display:block!important;width:100%!important;box-sizing:border-box!important;padding:14px 13px!important;color:#fff!important;font-size:14px!important;line-height:1.8!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important;text-align:right!important}
+#db-gallery .db-gallery-card:hover img{transform:scale(1.035)!important}
+#db-services .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-services .db-services-grid{gap:16px!important;align-items:stretch!important}
+#db-services .db-service{padding:0 0 15px!important;overflow:hidden!important;border:4px solid #fff!important;border-radius:17px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.12),0 0 0 1px rgba(79,90,46,.12)!important}
+#db-services .db-service .db-service-photo{display:block!important;width:100%!important;height:190px!important;max-width:none!important;object-fit:cover!important;object-position:center!important;margin:0 0 12px!important;padding:0!important;border:0!important;border-radius:12px 12px 0 0!important}
+#db-services .db-service .db-icon{margin-top:0!important}
+@media(max-width:700px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{gap:12px!important}#db-gallery .db-gallery-card{aspect-ratio:3/2!important;border-width:3px!important;border-radius:15px!important}#db-services .db-service .db-service-photo{height:165px!important}}
+@media(max-width:420px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{grid-template-columns:1fr!important}#db-gallery .db-gallery-card{aspect-ratio:16/10!important}#db-services .db-service .db-service-photo{height:210px!important}}
+</style>
+
+
+<script>
+(function(){
+ document.addEventListener('click',function(e){
+  var link=e.target.closest('.db-fixed-contact-bar a[href="#db-office-contacts"]');
+  if(!link)return;
+  var target=document.querySelector('.db-contact-submenu#db-office-contacts');
+  if(!target)return;
+  var menu=target.closest('.db-hamburger');
+  if(menu)menu.open=true;
+  target.open=true;
+  setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'center'});},40);
+ });
+})();
+</script>
+
+<style>
+/* نمایش کامل تصویرهای بخش همکاری؛ بدون بریدن نوشته‌های داخل عکس */
+#db-cooperation .db-coop-photo{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  aspect-ratio:auto!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  flex:0 0 auto!important;
+  background:#f4f4ef!important;
+}
+#db-cooperation .db-coop-card{overflow:hidden!important}
+</style>
+
+<script id="db-office-rotation-script">
+(function(){
+ function initOfficeRotation(){
+  var links=document.querySelectorAll('.db-rotating-contact');
+  if(!links.length) return;
+  var offices=[
+   {name:'دفتر شمال',phone:'02122131629'},
+   {name:'دفتر غرب',phone:'02144311218'},
+   {name:'دفتر شرق',phone:'02188015709'}
+  ];
+  links.forEach(function(link){
+   if(link.getAttribute('data-db-rotation-ready')==='1') return;
+   var name=link.querySelector('.db-office-copy strong');
+   var phone=link.querySelector('.db-office-copy small');
+   if(!name || !phone) return;
+   link.setAttribute('data-db-rotation-ready','1');
+   var index=0;
+   function showNext(){
+    index=(index+1)%offices.length;
+    var item=offices[index];
+    link.classList.add('is-changing');
+    window.setTimeout(function(){
+     link.href='tel:'+item.phone;
+     link.setAttribute('aria-label','تماس با '+item.name+'، '+item.phone);
+     name.textContent=item.name;
+     phone.textContent=item.phone;
+     link.classList.remove('is-changing');
+    },380);
+   }
+   window.setInterval(showNext,3000);
+  });
+ }
+ if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',initOfficeRotation,{once:true});
+ }else{
+  initOfficeRotation();
+ }
+})();
+</script>
+</body>
+</html>
+</blog:PostTemplate>
+<blog:ArchiveTemplate>
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title><-AutoPageTitle-></title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="content-language" content="fa">
+<meta name="description" content="<-BlogMetaDescription->">
+<meta name="generator" content="blogfa.com">
+<meta name="google-site-verification" content="lIJkxGqSe5-e4m2KytMnuXAP9S8fTx3omM3-bwdCwhg" />
+<meta property="og:title" content="<-AutoPageTitle->">
+<meta property="og:site_name" content="<-BlogTitle->">
+<meta property="og:description" content="<-BlogMetaDescription->">
+<link rel="alternate" type="application/rss+xml" title="<-BlogTitle->" href="<-BlogXmlLink->" />
+<link href="https://theme.blogfa.com/default/style.css" type="text/css" rel="stylesheet">
+<script src="https://theme.blogfa.com/public/theme.js"  type="text/javascript" ></script>
+<script type="text/javascript">
+try {
+cmt_caption[0]="نظرات";
+cmt_caption[1]="نظر بدهيد";
+cmt_caption[2]="يک نظر";
+cmt_caption[3]="نظر";
+cmt_tagname="comment_" ;
+cmt_blogid="<-BlogId->";
+}
+catch(e) {}
+</script>
+<style>:root{--db-orange:#f47721;--db-orange-dark:#df5d0b;--db-olive:#687343;--db-olive-dark:#4f5a2e;--db-ink:#202a35;--db-muted:#66717c;--db-light:#f0f1e7;--db-line:#dfe2d4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0!important;background:var(--db-orange)!important;color:var(--db-ink)!important;font-family:Tahoma,Arial,sans-serif!important;line-height:1.9!important;direction:rtl}a{color:var(--db-orange-dark);text-decoration:none;transition:all .2s ease}a:hover{color:#a93e00}#wrapper{max-width:1200px!important;width:94%!important;margin:24px auto!important;background:transparent!important}#headerbox{position:relative!important;overflow:hidden;background:radial-gradient(circle at 12% 15%,rgba(255,255,255,.14),transparent 30%),linear-gradient(125deg,#3f4926 0%,#687343 52%,#7b8750 100%)!important;border:2px solid rgba(255,255,255,.88)!important;border-radius:26px!important;box-shadow:0 16px 35px rgba(40,45,25,.22),inset 0 1px 0 rgba(255,255,255,.25)!important;margin-bottom:22px!important;padding:0!important}#header{min-height:260px!important;padding:48px 38px 78px!important;text-align:right!important;position:relative!important;z-index:1;color:#fff!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important}#header:before{content:"";position:absolute;left:-65px;top:-115px;width:330px;height:330px;border:38px solid rgba(255,255,255,.09);border-radius:50%;z-index:-1}#header .truck-art{position:absolute;left:18px;bottom:14px;width:min(46%,430px);height:auto;max-height:205px;filter:drop-shadow(0 10px 9px rgba(0,0,0,.2));pointer-events:none}#header .truck-art svg{display:block;width:100%;height:auto}#header h1,#header h2{position:relative;z-index:2;max-width:58%}#header h1{margin:0 0 8px!important;font-size:clamp(36px,5vw,58px)!important;font-weight:900!important;line-height:1.35!important;letter-spacing:-1.3px;text-shadow:0 4px 16px rgba(0,0,0,.38),0 1px 0 rgba(255,255,255,.12)!important}#header h1 a{color:#fff!important;display:inline-block!important;text-decoration:none!important}#header h1 a:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:58px;background:linear-gradient(180deg,#89965d,#4f5a2e);border-radius:8px;margin-left:13px;box-shadow:0 0 18px rgba(79,90,46,.4)}#header h2{margin:8px 0 0!important;color:#f4f5eb!important;font-size:clamp(13px,2vw,17px)!important;font-weight:500!important;letter-spacing:.2px!important}#headerbox:after{content:"دقیق بار؛ همراه مطمئن مسیر شما";display:block;position:absolute;bottom:22px;left:32px;background:linear-gradient(120deg,#687343,#4f5a2e);color:white;padding:10px 18px;border:1px solid rgba(255,255,255,.35);border-radius:12px;font-size:13px;font-weight:bold;box-shadow:0 7px 18px rgba(0,0,0,.18)}#container{display:flex!important;flex-direction:row!important;gap:22px!important;align-items:flex-start!important;width:100%!important;background:transparent!important}#content{float:none!important;order:1;flex:1 1 0!important;width:auto!important;min-width:0!important;background:transparent!important}#sidebar{float:none!important;order:2;flex:0 0 285px!important;width:285px!important;background:transparent!important}.post{background:#fff!important;border:1px solid var(--db-line)!important;border-radius:17px!important;overflow:hidden!important;margin:0 0 22px!important;padding:0!important;box-shadow:0 7px 24px rgba(37,48,58,.045)!important}.post h2{margin:0!important;padding:18px 23px!important;background:#fff!important;border-bottom:1px solid var(--db-line)!important;border-right:5px solid var(--db-olive)!important;font-size:20px!important;font-weight:800!important;line-height:1.7!important}.post h2 a{color:var(--db-ink)!important}.post h2 a:hover{color:var(--db-orange-dark)!important}.postbody{padding:22px 24px!important;background:#fff!important}.postcontent{font-size:14px!important;line-height:2.15!important;overflow-wrap:anywhere}.postcontent img{max-width:100%!important;height:auto!important;border-radius:12px}.postcontent iframe,.postcontent video{max-width:100%!important}.postinfo{padding:12px 22px!important;background:#fafbfc!important;border-top:1px solid var(--db-line)!important;color:#7a838c!important;font-size:11px!important}.postinfo a{color:var(--db-orange-dark)!important}.posttags{padding-top:12px;font-size:12px;color:var(--db-muted)}.posttags a{display:inline-block;background:var(--db-light);padding:2px 9px;border-radius:20px;margin:3px}.menu,.box,.profile,.custombox{background:#fff!important;border:1px solid var(--db-line)!important;border-radius:16px!important;margin:0 0 17px!important;padding:17px!important;box-shadow:0 7px 22px rgba(37,48,58,.04)!important}.menu ul,.box ul{list-style:none!important;margin:0!important;padding:0!important}.menu li,.box li{list-style:none!important;border-bottom:1px solid #f0f1f2;padding:8px 2px!important;font-size:13px}.menu li:last-child,.box li:last-child{border-bottom:0}.menu a{display:block;color:var(--db-ink)!important;font-weight:bold}.menu a:before{content:"";display:inline-block;width:6px;height:6px;background:var(--db-olive);border-radius:50%;margin-left:9px;vertical-align:middle}.menu a:hover,.box a:hover{color:var(--db-orange-dark)!important;padding-right:4px}.box h6{margin:0 0 10px!important;padding:0 10px 10px!important;border-bottom:2px solid var(--db-light)!important;border-right:4px solid var(--db-olive)!important;color:var(--db-ink)!important;font-size:14px!important;font-weight:800!important}.profile{font-size:13px;line-height:2;color:var(--db-muted)}.profile img{max-width:100%;height:auto;border-radius:12px}.custombox{font-size:13px;line-height:2}.nextandprevious{display:flex;justify-content:space-between;gap:10px;margin:20px 0}.nextandprevious a{display:inline-block;background:var(--db-olive);color:#fff!important;border-radius:9px;padding:8px 14px;font-size:12px;font-weight:bold}.nextandprevious a:hover{background:var(--db-olive-dark)}.copyright{text-align:center!important;color:#9aa1a8!important;font-size:10px!important;padding:12px!important}.copyright a{color:#9aa1a8!important}#sidebar .clear,#content .clear{clear:both}::selection{background:var(--db-orange);color:#fff}@media(max-width:800px){#wrapper{width:94%!important;margin:12px auto!important}#header{min-height:230px!important;padding:28px 22px 78px!important}#headerbox:after{bottom:16px;left:auto;right:22px;font-size:12px}#container{display:flex!important;flex-direction:column!important;gap:15px!important}#content{order:1!important;width:100%!important;flex:auto!important}#sidebar{order:2!important;width:100%!important;flex:auto!important}.post h2{font-size:18px!important;padding:14px 17px!important}.postbody{padding:17px!important}}@media(max-width:480px){#wrapper{width:96%!important;margin:8px auto!important}#header{padding:24px 17px 70px!important;min-height:220px!important}#header .truck-art{width:52%;left:5px;bottom:10px;max-height:125px}#header h1,#header h2{max-width:70%}#header h1{font-size:36px!important;line-height:1.35!important;text-shadow:0 4px 15px rgba(0,0,0,.4)!important}#header h1 a:before{height:40px;width:7px;margin-left:9px}#header h2{font-size:12px!important}#headerbox:after{right:17px;left:auto;padding:7px 12px;font-size:11px}.post{border-radius:13px!important}.post h2{font-size:16px!important}.postbody{padding:14px!important}}.about-daghighbar{width:100%!important;min-width:0!important;background:#fff!important;border:1px solid rgba(79,90,46,.18)!important;border-radius:18px!important;overflow:hidden!important;margin:0 0 24px!important;box-shadow:0 12px 30px rgba(35,38,20,.13)!important;color:#263024!important}.about-daghighbar .about-head{position:relative!important;background:linear-gradient(125deg,#4f5a2e 0%,#687343 58%,#7b8750 100%)!important;color:#fff!important;padding:24px 28px!important;border:0!important;border-right:5px solid var(--db-olive-dark)!important}.about-daghighbar .about-head h2{margin:0 0 6px!important;font-size:clamp(21px,2.3vw,27px)!important;font-weight:900!important;line-height:1.5!important;color:#fff!important}.about-daghighbar .about-head p{margin:0!important;color:#f4f5eb!important;font-size:14px!important;line-height:1.9!important}.about-daghighbar .about-body{padding:26px 28px 28px!important;background:#fff!important;color:#374034!important;font-size:15px!important;line-height:2.15!important;text-align:right!important;overflow-wrap:anywhere!important;word-break:normal!important}.about-daghighbar .about-body p{margin:0 0 16px!important;color:#374034!important;font-size:inherit!important;line-height:inherit!important}.about-daghighbar .about-body>p:first-child{padding:12px 15px!important;margin-bottom:18px!important;background:#f5f6ef!important;border-right:4px solid var(--db-orange)!important;border-radius:8px!important;color:#4f5a2e!important}.about-daghighbar .about-body h3{font-size:19px!important;line-height:1.7!important;color:#4f5a2e!important;margin:26px 0 12px!important;padding-bottom:8px!important;border-bottom:1px solid #e9ebdf!important}.about-daghighbar .about-points{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;margin:14px 0 22px!important;padding:0!important}.about-daghighbar .about-point{min-width:0!important;background:#f8f9f4!important;border:1px solid #e4e8d8!important;color:#596052!important;border-radius:12px!important;padding:15px 16px!important;font-size:14px!important;line-height:1.95!important}.about-daghighbar .about-point strong{color:#4f5a2e!important;display:block!important;margin:0 0 5px!important;font-size:15px!important;line-height:1.8!important}.about-daghighbar .about-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;background:var(--db-orange)!important;color:#fff!important;padding:11px 20px!important;border-radius:10px!important;font-weight:bold!important;margin-top:4px!important;line-height:1.7!important;box-shadow:0 5px 12px rgba(244,119,33,.2)!important}.about-daghighbar .about-cta:hover{background:var(--db-orange-dark)!important;color:#fff!important;transform:translateY(-1px)}@media(max-width:800px){.about-daghighbar .about-head{padding:21px 22px!important}.about-daghighbar .about-body{padding:22px!important;font-size:15px!important}}@media(max-width:480px){.about-daghighbar{border-radius:14px!important;margin-bottom:18px!important}.about-daghighbar .about-head{padding:17px 18px!important;border-right-color:var(--db-olive-dark)!important;border-right-width:4px!important}.about-daghighbar .about-head h2{font-size:21px!important}.about-daghighbar .about-head p{font-size:12px!important}.about-daghighbar .about-body{padding:17px 16px 20px!important;font-size:14px!important;line-height:2.05!important}.about-daghighbar .about-body p{margin-bottom:13px!important}.about-daghighbar .about-body>p:first-child{padding:10px 12px!important}.about-daghighbar .about-body h3{font-size:17px!important;margin:22px 0 10px!important}.about-daghighbar .about-points{grid-template-columns:1fr!important;gap:9px!important}.about-daghighbar .about-point{padding:12px 13px!important;font-size:13px!important}.about-daghighbar .about-point strong{font-size:14px!important}.about-daghighbar .about-cta{width:100%!important}}#headerbox,#headerbox:before{background-color:#687343!important}#headerbox{background-image:radial-gradient(circle at 12% 15%,rgba(255,255,255,.12),transparent 30%),linear-gradient(125deg,#3f4926 0%,#687343 52%,#7b8750 100%)!important}#headerbox,div#headerbox{background:#687343 !important;background-color:#687343 !important;background-image:radial-gradient(circle at 12% 15%,rgba(255,255,255,.10),transparent 30%),linear-gradient(125deg,#4f5a2e 0%,#687343 55%,#7b8750 100%) !important}#headerbox::before{background-color:transparent !important;border-color:rgba(255,255,255,.10) !important}html body #wrapper #headerbox,html body #wrapper div#headerbox{background:#687343 !important;background-color:#687343 !important;background-image:linear-gradient(135deg,#4f5a2e 0%,#687343 55%,#7b8750 100%) !important}html body #wrapper #header{background:transparent !important;background-color:transparent !important;background-image:none !important}html body #wrapper #headerbox::before{background-color:transparent !important;border-color:rgba(255,255,255,.10) !important}.db-hamburger{direction:rtl;position:relative;z-index:50;margin:0 0 14px auto;width:max-content;max-width:100%;font-family:Tahoma,Arial,sans-serif}.db-hamburger>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:12px;background:#687343;color:#fff;border:2px solid #4f5a2e;box-shadow:0 6px 16px rgba(40,45,25,.18);font-size:14px;font-weight:900;user-select:none}.db-hamburger>summary::-webkit-details-marker{display:none}.db-hamburger>summary:before{content:"☰";font-size:21px;line-height:1;color:#fff}.db-hamburger[open]>summary{background:#4f5a2e}.db-menu-items{position:absolute;top:calc(100% + 8px);right:0;left:auto;min-width:210px;width:max-content;max-width:min(88vw,300px);display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:10px;background:#f7f7ef;border:1px solid rgba(79,90,46,.3);border-radius:14px;box-shadow:0 12px 28px rgba(25,35,20,.22);text-align:right;box-sizing:border-box}.db-hamburger:not([open]) .db-menu-items{display:none}.db-hamburger[open] .db-menu-items{animation:none}@keyframes dbElevatorDown{0%{opacity:0;transform:translateY(-14px) scaleY(.88);transform-origin:top}70%{opacity:1;transform:translateY(2px) scaleY(1.015);transform-origin:top}100%{opacity:1;transform:translateY(0) scaleY(1);transform-origin:top}}@media(prefers-reduced-motion:reduce){.db-contact-submenu[open] .db-contact-options{animation:none}}.db-menu-items a{display:block;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#687343;color:#fff!important;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;text-align:right}.db-menu-items a:hover{background:#4f5a2e;color:#fff!important}.db-menu-items a.db-nav-home{background:#f47721}.db-menu-items a.db-nav-home:hover{background:#df5d0b}.db-contact-submenu{width:100%}.db-contact-submenu>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#4f5a2e;color:#fff;font-size:13px;font-weight:800;text-align:right;border:1px solid rgba(255,255,255,.28)}.db-contact-submenu>summary::-webkit-details-marker{display:none}.db-contact-submenu>summary:after{content:"⌄";font-size:18px;transition:transform .25s ease}.db-contact-submenu[open]>summary:after{transform:rotate(180deg)}.db-contact-options{display:flex;flex-direction:column;gap:6px;overflow:hidden;padding-top:6px}.db-contact-submenu:not([open]) .db-contact-options{display:none}.db-contact-submenu[open] .db-contact-options{animation:dbElevatorDown .35s ease-out both}.db-contact-options a{display:block;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#eef0e5;color:#4f5a2e!important;border:1px solid #d9dec9;text-decoration:none;font-size:13px;font-weight:800;text-align:right}.db-contact-options a:hover{background:#e1e6d4}@media(max-width:480px){.db-hamburger{margin:0 0 10px auto}.db-hamburger>summary{padding:10px 15px}.db-menu-items{min-width:190px;max-width:88vw;right:0;left:auto}}#headerbox{background:#f47721!important;padding:0!important;overflow:hidden!important;border:3px solid #f4f0df!important;border-radius:30px!important;box-shadow:0 12px 30px rgba(35,40,20,.2)!important;line-height:0!important}#headerbox:before,#headerbox:after{display:none!important;content:none!important}#headerbox .db-banner-link{display:block!important;width:100%!important;margin:0!important;padding:0!important;line-height:0!important}#headerbox .db-banner-image{display:block!important;width:100%!important;height:auto!important;max-width:none!important;object-fit:contain!important;border:0!important;border-radius:0!important;margin:0!important;padding:0!important}#header{display:none!important;min-height:0!important;padding:0!important}@media(max-width:600px){#wrapper{width:96%!important;margin:12px auto!important}#headerbox{border-radius:18px!important}}
+/* نوار تماس ثابت پایین صفحه */
+.db-fixed-contact-bar{position:fixed!important;z-index:99999!important;right:0!important;bottom:0!important;left:0!important;width:100%!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;background:#4f5a2e!important;box-shadow:0 -3px 14px rgba(0,0,0,.18)!important;direction:rtl!important;margin:0!important;padding:0!important}
+.db-fixed-contact-bar a{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;min-width:0!important;min-height:76px!important;padding:8px 4px!important;color:#fff!important;text-align:center!important;text-decoration:underline!important;font-family:Tahoma,Arial,sans-serif!important;font-size:clamp(11px,2.7vw,16px)!important;font-weight:800!important;line-height:1.8!important;overflow-wrap:anywhere!important;border-left:1px solid rgba(255,255,255,.12)!important;background:#4f5a2e!important;box-sizing:border-box!important}
+.db-fixed-contact-bar a:nth-child(2){background:#424b25!important}
+.db-fixed-contact-bar a:nth-child(3){background:#59663a!important}
+.db-fixed-contact-bar a:hover,.db-fixed-contact-bar a:focus{background:#343d1d!important;color:#fff!important}
+body{padding-bottom:86px!important}
+@media(min-width:700px){.db-fixed-contact-bar{left:auto!important;right:max(0px,calc((100% - 1200px)/2))!important;width:min(100%,1200px)!important}.db-fixed-contact-bar a{min-height:70px!important}}
+@media(max-width:360px){.db-fixed-contact-bar a{font-size:10px!important;padding:6px 2px!important;line-height:1.6!important}.db-fixed-contact-bar{min-height:70px!important}body{padding-bottom:78px!important}}
+</style>
+</head>
+<body>
+<div id="wrapper">
+<div class="db-topbar"><details class="db-hamburger">
+<summary>منوی اصلی دقیق بار</summary>
+<nav class="db-menu-items" aria-label="منوی اصلی دقیق بار">
+<a class="db-nav-home" href="/">خانه</a>
+<a href="/#about-us">درباره ما</a>
+<a href="/posts/">عناوین مطالب</a>
+<a href="<-BlogArchiveLink->">آرشیو</a>
+<details class="db-contact-submenu" id="db-office-contacts">
+<summary>تماس با ما</summary>
+<div class="db-contact-options" id="contact-phones">
+<a href="tel:02122131629" aria-label="تماس با دفتر شمال">☎ دفتر شمال</a>
+<a href="tel:02144311218" aria-label="تماس با دفتر غرب">☎ دفتر غرب</a>
+<a href="tel:02188015709" aria-label="تماس با دفتر شرق">☎ دفتر شرق</a>
+</div>
+</details>
+</nav>
+</details>
+<a class="db-rotating-contact" href="tel:02122131629" aria-label="تماس با دفتر شمال" aria-live="polite"><span class="db-phone-icon" aria-hidden="true">☎</span><span class="db-office-copy"><strong>دفتر شمال</strong><small>02122131629</small></span></a>
+</div>
+<div id="headerbox">
+<div class="db-slider" id="dbSlider">
+<a class="db-banner-link db-slide is-active" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/2b2602_26file-00000000da2481f4985c846925e20b01.png" alt="حمل‌ونقل دقیق بار؛ بار شما، تعهد ما | حمل‌ونقل مطمئن و دقیق">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/72f104_26file-000000002db081f48a6439804ff68eff.png" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/8e5d04_26IMG-20261104-123413-301.jpg" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<div class="db-dots" id="dbDots"></div>
+</div>
+<style>
+#dbSlider{position:relative;direction:ltr;touch-action:pan-y}
+#dbSlider .db-slide{position:absolute!important;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s}
+#dbSlider .db-slide:first-child{position:relative!important}
+#dbSlider .db-slide.is-active{opacity:1;visibility:visible;z-index:1}
+#dbSlider .db-slide .db-banner-image{height:100%!important;object-fit:cover!important}
+#dbSlider .db-slide:first-child .db-banner-image{height:auto!important}
+#dbSlider .db-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px;z-index:3;line-height:0}
+#dbSlider .db-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer;box-shadow:0 0 3px rgba(0,0,0,.5)}
+#dbSlider .db-dots button.is-active{background:#f47721;width:22px;border-radius:6px}
+</style>
+<script>
+(function(){
+var box=document.getElementById('dbSlider');if(!box)return;
+var s=box.querySelectorAll('.db-slide'),d=document.getElementById('dbDots'),i=0,timer,x0=null;
+if(s.length<2){d.style.display='none';return;}
+for(var k=0;k<s.length;k++){(function(n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','اسلاید '+(n+1));b.onclick=function(){go(n);start();};d.appendChild(b);})(k);}
+var dots=d.children;
+function go(n){s[i].classList.remove('is-active');dots[i].classList.remove('is-active');i=(n+s.length)%s.length;s[i].classList.add('is-active');dots[i].classList.add('is-active');}
+function start(){clearInterval(timer);timer=setInterval(function(){go(i+1);},5000);}
+box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(dx<0?i+1:i-1);start();}x0=null;});
+go(0);start();
+})();
+</script>
+</div>
+<div id="container">
+<div id="content">
+<div class="post">
+<h2>نوشته های پیشین</h2>
+<div class="postbody">
+<div class="postcontent">
+<BlogArchive>
+<a href="<-ArchiveLink->"><-ArchiveTitle-></a><br>
+</BlogArchive>
+<div class="clear"></div>
+</div>
+</div>
+</div>
+</div>
+<div id="sidebar">
+<BlogProfile>
+<div class="profile">
+<BlogPhoto><img src="<-BlogPhotoLink->" ></BlogPhoto>
+<-BlogAbout->
+</div>
+</BlogProfile>
+<div class="menu">
+<ul>
+<BlogProfileLinkBlock><li><a href="<-BlogProfileLink->">پروفایل مدیر وبلاگ</a></li></BlogProfileLinkBlock>
+<BlogEmailBlock><li><a href="mailto:<-BlogEmail->">پست الکترونیک</a></li></BlogEmailBlock>
+<li><a href="/posts/">عناوین نوشته ها</a></li>
+</ul>
+</div>
+<BlogLinksBlock>
+<div class="box">
+<h6>پیوندها</h6>
+<ul>
+<BlogLinks>
+<li><a href="<-LinkUrl->" target="_blank"><-LinkTitle-></a></li>
+</BlogLinks>
+</ul>
+</div>
+</BlogLinksBlock>
+<div class="custombox">
+<-BlogCustomHtml->
+<div class="clear"></div>
+</div>
+<div class="copyright">
+تمامی حقوق این سایت متعلق به شرکت دقیق بار می‌باشد و هرگونه کپی‌برداری پیگرد قانونی دارد.
+<img class="db-trust-symbol" src="https://uploadkon.ir/uploads/c1b727_26enamad-icon-text-color-blue-1024-768x768.png" alt="نماد اعتماد الکترونیکی">
+</div>
+</div>
+<div class="clear"></div>
+</div>
+</div>
+
+<div class="db-fixed-contact-bar" role="navigation" aria-label="تماس مستقیم با دفاتر دقیق بار">
+<a href="tel:02122131629" aria-label="تماس مستقیم با دفتر شمال"><span>☎ تماس مستقیم</span><span>دفتر شمال</span></a>
+<a href="tel:02144311218" aria-label="تماس مستقیم با دفتر غرب"><span>☎ تماس مستقیم</span><span>دفتر غرب</span></a>
+<a href="tel:02188015709" aria-label="تماس مستقیم با دفتر شرق"><span>☎ تماس مستقیم</span><span>دفتر شرق</span></a>
+</div>
+
+
+<style>
+/* کارت‌های تصویری بزرگ‌تر با قاب سفید؛ گالری خدمات و ناوگان */
+#db-gallery .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-gallery .db-gallery-grid{gap:16px!important;align-items:stretch!important}
+#db-gallery .db-gallery-card{position:relative!important;display:flex!important;min-width:0!important;width:100%!important;aspect-ratio:4/3!important;min-height:0!important;height:auto!important;overflow:hidden!important;padding:0!important;border:4px solid #fff!important;border-radius:18px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.16),0 0 0 1px rgba(79,90,46,.12)!important;isolation:isolate!important}
+#db-gallery .db-gallery-card img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;margin:0!important;padding:0!important;border:0!important;border-radius:12px!important;z-index:-2!important;transition:transform .35s ease!important}
+#db-gallery .db-gallery-card:after{content:""!important;display:block!important;position:absolute!important;inset:0!important;border-radius:12px!important;background:linear-gradient(180deg,rgba(15,22,14,0) 42%,rgba(15,22,14,.78) 100%)!important;z-index:-1!important}
+#db-gallery .db-gallery-card strong{display:block!important;width:100%!important;box-sizing:border-box!important;padding:14px 13px!important;color:#fff!important;font-size:14px!important;line-height:1.8!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important;text-align:right!important}
+#db-gallery .db-gallery-card:hover img{transform:scale(1.035)!important}
+#db-services .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-services .db-services-grid{gap:16px!important;align-items:stretch!important}
+#db-services .db-service{padding:0 0 15px!important;overflow:hidden!important;border:4px solid #fff!important;border-radius:17px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.12),0 0 0 1px rgba(79,90,46,.12)!important}
+#db-services .db-service .db-service-photo{display:block!important;width:100%!important;height:190px!important;max-width:none!important;object-fit:cover!important;object-position:center!important;margin:0 0 12px!important;padding:0!important;border:0!important;border-radius:12px 12px 0 0!important}
+#db-services .db-service .db-icon{margin-top:0!important}
+@media(max-width:700px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{gap:12px!important}#db-gallery .db-gallery-card{aspect-ratio:3/2!important;border-width:3px!important;border-radius:15px!important}#db-services .db-service .db-service-photo{height:165px!important}}
+@media(max-width:420px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{grid-template-columns:1fr!important}#db-gallery .db-gallery-card{aspect-ratio:16/10!important}#db-services .db-service .db-service-photo{height:210px!important}}
+</style>
+
+
+<script>
+(function(){
+ document.addEventListener('click',function(e){
+  var link=e.target.closest('.db-fixed-contact-bar a[href="#db-office-contacts"]');
+  if(!link)return;
+  var target=document.querySelector('.db-contact-submenu#db-office-contacts');
+  if(!target)return;
+  var menu=target.closest('.db-hamburger');
+  if(menu)menu.open=true;
+  target.open=true;
+  setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'center'});},40);
+ });
+})();
+</script>
+
+<style>
+/* نمایش کامل تصویرهای بخش همکاری؛ بدون بریدن نوشته‌های داخل عکس */
+#db-cooperation .db-coop-photo{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  aspect-ratio:auto!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  flex:0 0 auto!important;
+  background:#f4f4ef!important;
+}
+#db-cooperation .db-coop-card{overflow:hidden!important}
+</style>
+
+<script id="db-office-rotation-script">
+(function(){
+ function initOfficeRotation(){
+  var links=document.querySelectorAll('.db-rotating-contact');
+  if(!links.length) return;
+  var offices=[
+   {name:'دفتر شمال',phone:'02122131629'},
+   {name:'دفتر غرب',phone:'02144311218'},
+   {name:'دفتر شرق',phone:'02188015709'}
+  ];
+  links.forEach(function(link){
+   if(link.getAttribute('data-db-rotation-ready')==='1') return;
+   var name=link.querySelector('.db-office-copy strong');
+   var phone=link.querySelector('.db-office-copy small');
+   if(!name || !phone) return;
+   link.setAttribute('data-db-rotation-ready','1');
+   var index=0;
+   function showNext(){
+    index=(index+1)%offices.length;
+    var item=offices[index];
+    link.classList.add('is-changing');
+    window.setTimeout(function(){
+     link.href='tel:'+item.phone;
+     link.setAttribute('aria-label','تماس با '+item.name+'، '+item.phone);
+     name.textContent=item.name;
+     phone.textContent=item.phone;
+     link.classList.remove('is-changing');
+    },380);
+   }
+   window.setInterval(showNext,3000);
+  });
+ }
+ if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',initOfficeRotation,{once:true});
+ }else{
+  initOfficeRotation();
+ }
+})();
+</script>
+</body>
+</html>
+</blog:ArchiveTemplate>
+<blog:PageTemplate>
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<title><-AutoPageTitle-></title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="content-language" content="fa">
+<meta name="description" content="<-BlogMetaDescription->">
+<meta name="generator" content="blogfa.com">
+<meta name="google-site-verification" content="lIJkxGqSe5-e4m2KytMnuXAP9S8fTx3omM3-bwdCwhg" />
+<meta property="og:title" content="<-AutoPageTitle->">
+<meta property="og:site_name" content="<-BlogTitle->">
+<meta property="og:description" content="<-BlogMetaDescription->">
+<link rel="alternate" type="application/rss+xml" title="<-BlogTitle->" href="<-BlogXmlLink->" />
+<link href="https://theme.blogfa.com/default/style.css" type="text/css" rel="stylesheet">
+<script src="https://theme.blogfa.com/public/theme.js"  type="text/javascript" ></script>
+<script type="text/javascript">
+try {
+cmt_caption[0]="نظرات";
+cmt_caption[1]="نظر بدهيد";
+cmt_caption[2]="يک نظر";
+cmt_caption[3]="نظر";
+cmt_tagname="comment_" ;
+cmt_blogid="<-BlogId->";
+}
+catch(e) {}
+</script>
+<style>:root{--db-orange:#f47721;--db-orange-dark:#df5d0b;--db-olive:#687343;--db-olive-dark:#4f5a2e;--db-ink:#202a35;--db-muted:#66717c;--db-light:#f0f1e7;--db-line:#dfe2d4}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0!important;background:var(--db-orange)!important;color:var(--db-ink)!important;font-family:Tahoma,Arial,sans-serif!important;line-height:1.9!important;direction:rtl}a{color:var(--db-orange-dark);text-decoration:none;transition:all .2s ease}a:hover{color:#a93e00}#wrapper{max-width:1200px!important;width:94%!important;margin:24px auto!important;background:transparent!important}#headerbox{position:relative!important;overflow:hidden;background:radial-gradient(circle at 12% 15%,rgba(255,255,255,.14),transparent 30%),linear-gradient(125deg,#3f4926 0%,#687343 52%,#7b8750 100%)!important;border:2px solid rgba(255,255,255,.88)!important;border-radius:26px!important;box-shadow:0 16px 35px rgba(40,45,25,.22),inset 0 1px 0 rgba(255,255,255,.25)!important;margin-bottom:22px!important;padding:0!important}#header{min-height:260px!important;padding:48px 38px 78px!important;text-align:right!important;position:relative!important;z-index:1;color:#fff!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important}#header:before{content:"";position:absolute;left:-65px;top:-115px;width:330px;height:330px;border:38px solid rgba(255,255,255,.09);border-radius:50%;z-index:-1}#header .truck-art{position:absolute;left:18px;bottom:14px;width:min(46%,430px);height:auto;max-height:205px;filter:drop-shadow(0 10px 9px rgba(0,0,0,.2));pointer-events:none}#header .truck-art svg{display:block;width:100%;height:auto}#header h1,#header h2{position:relative;z-index:2;max-width:58%}#header h1{margin:0 0 8px!important;font-size:clamp(36px,5vw,58px)!important;font-weight:900!important;line-height:1.35!important;letter-spacing:-1.3px;text-shadow:0 4px 16px rgba(0,0,0,.38),0 1px 0 rgba(255,255,255,.12)!important}#header h1 a{color:#fff!important;display:inline-block!important;text-decoration:none!important}#header h1 a:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:58px;background:linear-gradient(180deg,#89965d,#4f5a2e);border-radius:8px;margin-left:13px;box-shadow:0 0 18px rgba(79,90,46,.4)}#header h2{margin:8px 0 0!important;color:#f4f5eb!important;font-size:clamp(13px,2vw,17px)!important;font-weight:500!important;letter-spacing:.2px!important}#headerbox:after{content:"دقیق بار؛ همراه مطمئن مسیر شما";display:block;position:absolute;bottom:22px;left:32px;background:linear-gradient(120deg,#687343,#4f5a2e);color:white;padding:10px 18px;border:1px solid rgba(255,255,255,.35);border-radius:12px;font-size:13px;font-weight:bold;box-shadow:0 7px 18px rgba(0,0,0,.18)}#container{display:flex!important;flex-direction:row!important;gap:22px!important;align-items:flex-start!important;width:100%!important;background:transparent!important}#content{float:none!important;order:1;flex:1 1 0!important;width:auto!important;min-width:0!important;background:transparent!important}#sidebar{float:none!important;order:2;flex:0 0 285px!important;width:285px!important;background:transparent!important}.post{background:#fff!important;border:1px solid var(--db-line)!important;border-radius:17px!important;overflow:hidden!important;margin:0 0 22px!important;padding:0!important;box-shadow:0 7px 24px rgba(37,48,58,.045)!important}.post h2{margin:0!important;padding:18px 23px!important;background:#fff!important;border-bottom:1px solid var(--db-line)!important;border-right:5px solid var(--db-olive)!important;font-size:20px!important;font-weight:800!important;line-height:1.7!important}.post h2 a{color:var(--db-ink)!important}.post h2 a:hover{color:var(--db-orange-dark)!important}.postbody{padding:22px 24px!important;background:#fff!important}.postcontent{font-size:14px!important;line-height:2.15!important;overflow-wrap:anywhere}.postcontent img{max-width:100%!important;height:auto!important;border-radius:12px}.postcontent iframe,.postcontent video{max-width:100%!important}.postinfo{padding:12px 22px!important;background:#fafbfc!important;border-top:1px solid var(--db-line)!important;color:#7a838c!important;font-size:11px!important}.postinfo a{color:var(--db-orange-dark)!important}.posttags{padding-top:12px;font-size:12px;color:var(--db-muted)}.posttags a{display:inline-block;background:var(--db-light);padding:2px 9px;border-radius:20px;margin:3px}.menu,.box,.profile,.custombox{background:#fff!important;border:1px solid var(--db-line)!important;border-radius:16px!important;margin:0 0 17px!important;padding:17px!important;box-shadow:0 7px 22px rgba(37,48,58,.04)!important}.menu ul,.box ul{list-style:none!important;margin:0!important;padding:0!important}.menu li,.box li{list-style:none!important;border-bottom:1px solid #f0f1f2;padding:8px 2px!important;font-size:13px}.menu li:last-child,.box li:last-child{border-bottom:0}.menu a{display:block;color:var(--db-ink)!important;font-weight:bold}.menu a:before{content:"";display:inline-block;width:6px;height:6px;background:var(--db-olive);border-radius:50%;margin-left:9px;vertical-align:middle}.menu a:hover,.box a:hover{color:var(--db-orange-dark)!important;padding-right:4px}.box h6{margin:0 0 10px!important;padding:0 10px 10px!important;border-bottom:2px solid var(--db-light)!important;border-right:4px solid var(--db-olive)!important;color:var(--db-ink)!important;font-size:14px!important;font-weight:800!important}.profile{font-size:13px;line-height:2;color:var(--db-muted)}.profile img{max-width:100%;height:auto;border-radius:12px}.custombox{font-size:13px;line-height:2}.nextandprevious{display:flex;justify-content:space-between;gap:10px;margin:20px 0}.nextandprevious a{display:inline-block;background:var(--db-olive);color:#fff!important;border-radius:9px;padding:8px 14px;font-size:12px;font-weight:bold}.nextandprevious a:hover{background:var(--db-olive-dark)}.copyright{text-align:center!important;color:#9aa1a8!important;font-size:10px!important;padding:12px!important}.copyright a{color:#9aa1a8!important}#sidebar .clear,#content .clear{clear:both}::selection{background:var(--db-orange);color:#fff}@media(max-width:800px){#wrapper{width:94%!important;margin:12px auto!important}#header{min-height:230px!important;padding:28px 22px 78px!important}#headerbox:after{bottom:16px;left:auto;right:22px;font-size:12px}#container{display:flex!important;flex-direction:column!important;gap:15px!important}#content{order:1!important;width:100%!important;flex:auto!important}#sidebar{order:2!important;width:100%!important;flex:auto!important}.post h2{font-size:18px!important;padding:14px 17px!important}.postbody{padding:17px!important}}@media(max-width:480px){#wrapper{width:96%!important;margin:8px auto!important}#header{padding:24px 17px 70px!important;min-height:220px!important}#header .truck-art{width:52%;left:5px;bottom:10px;max-height:125px}#header h1,#header h2{max-width:70%}#header h1{font-size:36px!important;line-height:1.35!important;text-shadow:0 4px 15px rgba(0,0,0,.4)!important}#header h1 a:before{height:40px;width:7px;margin-left:9px}#header h2{font-size:12px!important}#headerbox:after{right:17px;left:auto;padding:7px 12px;font-size:11px}.post{border-radius:13px!important}.post h2{font-size:16px!important}.postbody{padding:14px!important}}.about-daghighbar{width:100%!important;min-width:0!important;background:#fff!important;border:1px solid rgba(79,90,46,.18)!important;border-radius:18px!important;overflow:hidden!important;margin:0 0 24px!important;box-shadow:0 12px 30px rgba(35,38,20,.13)!important;color:#263024!important}.about-daghighbar .about-head{position:relative!important;background:linear-gradient(125deg,#4f5a2e 0%,#687343 58%,#7b8750 100%)!important;color:#fff!important;padding:24px 28px!important;border:0!important;border-right:5px solid var(--db-olive-dark)!important}.about-daghighbar .about-head h2{margin:0 0 6px!important;font-size:clamp(21px,2.3vw,27px)!important;font-weight:900!important;line-height:1.5!important;color:#fff!important}.about-daghighbar .about-head p{margin:0!important;color:#f4f5eb!important;font-size:14px!important;line-height:1.9!important}.about-daghighbar .about-body{padding:26px 28px 28px!important;background:#fff!important;color:#374034!important;font-size:15px!important;line-height:2.15!important;text-align:right!important;overflow-wrap:anywhere!important;word-break:normal!important}.about-daghighbar .about-body p{margin:0 0 16px!important;color:#374034!important;font-size:inherit!important;line-height:inherit!important}.about-daghighbar .about-body>p:first-child{padding:12px 15px!important;margin-bottom:18px!important;background:#f5f6ef!important;border-right:4px solid var(--db-orange)!important;border-radius:8px!important;color:#4f5a2e!important}.about-daghighbar .about-body h3{font-size:19px!important;line-height:1.7!important;color:#4f5a2e!important;margin:26px 0 12px!important;padding-bottom:8px!important;border-bottom:1px solid #e9ebdf!important}.about-daghighbar .about-points{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;margin:14px 0 22px!important;padding:0!important}.about-daghighbar .about-point{min-width:0!important;background:#f8f9f4!important;border:1px solid #e4e8d8!important;color:#596052!important;border-radius:12px!important;padding:15px 16px!important;font-size:14px!important;line-height:1.95!important}.about-daghighbar .about-point strong{color:#4f5a2e!important;display:block!important;margin:0 0 5px!important;font-size:15px!important;line-height:1.8!important}.about-daghighbar .about-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;background:var(--db-orange)!important;color:#fff!important;padding:11px 20px!important;border-radius:10px!important;font-weight:bold!important;margin-top:4px!important;line-height:1.7!important;box-shadow:0 5px 12px rgba(244,119,33,.2)!important}.about-daghighbar .about-cta:hover{background:var(--db-orange-dark)!important;color:#fff!important;transform:translateY(-1px)}@media(max-width:800px){.about-daghighbar .about-head{padding:21px 22px!important}.about-daghighbar .about-body{padding:22px!important;font-size:15px!important}}@media(max-width:480px){.about-daghighbar{border-radius:14px!important;margin-bottom:18px!important}.about-daghighbar .about-head{padding:17px 18px!important;border-right-color:var(--db-olive-dark)!important;border-right-width:4px!important}.about-daghighbar .about-head h2{font-size:21px!important}.about-daghighbar .about-head p{font-size:12px!important}.about-daghighbar .about-body{padding:17px 16px 20px!important;font-size:14px!important;line-height:2.05!important}.about-daghighbar .about-body p{margin-bottom:13px!important}.about-daghighbar .about-body>p:first-child{padding:10px 12px!important}.about-daghighbar .about-body h3{font-size:17px!important;margin:22px 0 10px!important}.about-daghighbar .about-points{grid-template-columns:1fr!important;gap:9px!important}.about-daghighbar .about-point{padding:12px 13px!important;font-size:13px!important}.about-daghighbar .about-point strong{font-size:14px!important}.about-daghighbar .about-cta{width:100%!important}}#headerbox,#headerbox:before{background-color:#687343!important}#headerbox{background-image:radial-gradient(circle at 12% 15%,rgba(255,255,255,.12),transparent 30%),linear-gradient(125deg,#3f4926 0%,#687343 52%,#7b8750 100%)!important}#headerbox,div#headerbox{background:#687343 !important;background-color:#687343 !important;background-image:radial-gradient(circle at 12% 15%,rgba(255,255,255,.10),transparent 30%),linear-gradient(125deg,#4f5a2e 0%,#687343 55%,#7b8750 100%) !important}#headerbox::before{background-color:transparent !important;border-color:rgba(255,255,255,.10) !important}html body #wrapper #headerbox,html body #wrapper div#headerbox{background:#687343 !important;background-color:#687343 !important;background-image:linear-gradient(135deg,#4f5a2e 0%,#687343 55%,#7b8750 100%) !important}html body #wrapper #header{background:transparent !important;background-color:transparent !important;background-image:none !important}html body #wrapper #headerbox::before{background-color:transparent !important;border-color:rgba(255,255,255,.10) !important}.db-hamburger{direction:rtl;position:relative;z-index:50;margin:0 0 14px auto;width:max-content;max-width:100%;font-family:Tahoma,Arial,sans-serif}.db-hamburger>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:11px 18px;border-radius:12px;background:#687343;color:#fff;border:2px solid #4f5a2e;box-shadow:0 6px 16px rgba(40,45,25,.18);font-size:14px;font-weight:900;user-select:none}.db-hamburger>summary::-webkit-details-marker{display:none}.db-hamburger>summary:before{content:"☰";font-size:21px;line-height:1;color:#fff}.db-hamburger[open]>summary{background:#4f5a2e}.db-menu-items{position:absolute;top:calc(100% + 8px);right:0;left:auto;min-width:210px;width:max-content;max-width:min(88vw,300px);display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:10px;background:#f7f7ef;border:1px solid rgba(79,90,46,.3);border-radius:14px;box-shadow:0 12px 28px rgba(25,35,20,.22);text-align:right;box-sizing:border-box}.db-hamburger:not([open]) .db-menu-items{display:none}.db-hamburger[open] .db-menu-items{animation:none}@keyframes dbElevatorDown{0%{opacity:0;transform:translateY(-14px) scaleY(.88);transform-origin:top}70%{opacity:1;transform:translateY(2px) scaleY(1.015);transform-origin:top}100%{opacity:1;transform:translateY(0) scaleY(1);transform-origin:top}}@media(prefers-reduced-motion:reduce){.db-contact-submenu[open] .db-contact-options{animation:none}}.db-menu-items a{display:block;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#687343;color:#fff!important;font-size:13px;font-weight:800;text-decoration:none;white-space:nowrap;text-align:right}.db-menu-items a:hover{background:#4f5a2e;color:#fff!important}.db-menu-items a.db-nav-home{background:#f47721}.db-menu-items a.db-nav-home:hover{background:#df5d0b}.db-contact-submenu{width:100%}.db-contact-submenu>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#4f5a2e;color:#fff;font-size:13px;font-weight:800;text-align:right;border:1px solid rgba(255,255,255,.28)}.db-contact-submenu>summary::-webkit-details-marker{display:none}.db-contact-submenu>summary:after{content:"⌄";font-size:18px;transition:transform .25s ease}.db-contact-submenu[open]>summary:after{transform:rotate(180deg)}.db-contact-options{display:flex;flex-direction:column;gap:6px;overflow:hidden;padding-top:6px}.db-contact-submenu:not([open]) .db-contact-options{display:none}.db-contact-submenu[open] .db-contact-options{animation:dbElevatorDown .35s ease-out both}.db-contact-options a{display:block;width:100%;box-sizing:border-box;padding:10px 13px;border-radius:9px;background:#eef0e5;color:#4f5a2e!important;border:1px solid #d9dec9;text-decoration:none;font-size:13px;font-weight:800;text-align:right}.db-contact-options a:hover{background:#e1e6d4}@media(max-width:480px){.db-hamburger{margin:0 0 10px auto}.db-hamburger>summary{padding:10px 15px}.db-menu-items{min-width:190px;max-width:88vw;right:0;left:auto}}#headerbox{background:#f47721!important;padding:0!important;overflow:hidden!important;border:3px solid #f4f0df!important;border-radius:30px!important;box-shadow:0 12px 30px rgba(35,40,20,.2)!important;line-height:0!important}#headerbox:before,#headerbox:after{display:none!important;content:none!important}#headerbox .db-banner-link{display:block!important;width:100%!important;margin:0!important;padding:0!important;line-height:0!important}#headerbox .db-banner-image{display:block!important;width:100%!important;height:auto!important;max-width:none!important;object-fit:contain!important;border:0!important;border-radius:0!important;margin:0!important;padding:0!important}#header{display:none!important;min-height:0!important;padding:0!important}@media(max-width:600px){#wrapper{width:96%!important;margin:12px auto!important}#headerbox{border-radius:18px!important}}
+/* نوار تماس ثابت پایین صفحه */
+.db-fixed-contact-bar{position:fixed!important;z-index:99999!important;right:0!important;bottom:0!important;left:0!important;width:100%!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;background:#4f5a2e!important;box-shadow:0 -3px 14px rgba(0,0,0,.18)!important;direction:rtl!important;margin:0!important;padding:0!important}
+.db-fixed-contact-bar a{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;min-width:0!important;min-height:76px!important;padding:8px 4px!important;color:#fff!important;text-align:center!important;text-decoration:underline!important;font-family:Tahoma,Arial,sans-serif!important;font-size:clamp(11px,2.7vw,16px)!important;font-weight:800!important;line-height:1.8!important;overflow-wrap:anywhere!important;border-left:1px solid rgba(255,255,255,.12)!important;background:#4f5a2e!important;box-sizing:border-box!important}
+.db-fixed-contact-bar a:nth-child(2){background:#424b25!important}
+.db-fixed-contact-bar a:nth-child(3){background:#59663a!important}
+.db-fixed-contact-bar a:hover,.db-fixed-contact-bar a:focus{background:#343d1d!important;color:#fff!important}
+body{padding-bottom:86px!important}
+@media(min-width:700px){.db-fixed-contact-bar{left:auto!important;right:max(0px,calc((100% - 1200px)/2))!important;width:min(100%,1200px)!important}.db-fixed-contact-bar a{min-height:70px!important}}
+@media(max-width:360px){.db-fixed-contact-bar a{font-size:10px!important;padding:6px 2px!important;line-height:1.6!important}.db-fixed-contact-bar{min-height:70px!important}body{padding-bottom:78px!important}}
+</style>
+</head>
+<body>
+<div id="wrapper">
+<div class="db-topbar"><details class="db-hamburger">
+<summary>منوی اصلی دقیق بار</summary>
+<nav class="db-menu-items" aria-label="منوی اصلی دقیق بار">
+<a class="db-nav-home" href="/">خانه</a>
+<a href="/#about-us">درباره ما</a>
+<a href="/posts/">عناوین مطالب</a>
+<a href="<-BlogArchiveLink->">آرشیو</a>
+<details class="db-contact-submenu" id="db-office-contacts">
+<summary>تماس با ما</summary>
+<div class="db-contact-options" id="contact-phones">
+<a href="tel:02122131629" aria-label="تماس با دفتر شمال">☎ دفتر شمال</a>
+<a href="tel:02144311218" aria-label="تماس با دفتر غرب">☎ دفتر غرب</a>
+<a href="tel:02188015709" aria-label="تماس با دفتر شرق">☎ دفتر شرق</a>
+</div>
+</details>
+</nav>
+</details>
+<a class="db-rotating-contact" href="tel:02122131629" aria-label="تماس با دفتر شمال" aria-live="polite"><span class="db-phone-icon" aria-hidden="true">☎</span><span class="db-office-copy"><strong>دفتر شمال</strong><small>02122131629</small></span></a>
+</div>
+<div id="headerbox">
+<div class="db-slider" id="dbSlider">
+<a class="db-banner-link db-slide is-active" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/2b2602_26file-00000000da2481f4985c846925e20b01.png" alt="حمل‌ونقل دقیق بار؛ بار شما، تعهد ما | حمل‌ونقل مطمئن و دقیق">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/72f104_26file-000000002db081f48a6439804ff68eff.png" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<a class="db-banner-link db-slide" href="<-BlogUrl->" aria-label="حمل‌ونقل دقیق بار">
+<img class="db-banner-image" src="https://uploadkon.ir/uploads/8e5d04_26IMG-20261104-123413-301.jpg" alt="حمل‌ونقل دقیق بار" loading="lazy">
+</a>
+<div class="db-dots" id="dbDots"></div>
+</div>
+<style>
+#dbSlider{position:relative;direction:ltr;touch-action:pan-y}
+#dbSlider .db-slide{position:absolute!important;inset:0;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s}
+#dbSlider .db-slide:first-child{position:relative!important}
+#dbSlider .db-slide.is-active{opacity:1;visibility:visible;z-index:1}
+#dbSlider .db-slide .db-banner-image{height:100%!important;object-fit:cover!important}
+#dbSlider .db-slide:first-child .db-banner-image{height:auto!important}
+#dbSlider .db-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:8px;z-index:3;line-height:0}
+#dbSlider .db-dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer;box-shadow:0 0 3px rgba(0,0,0,.5)}
+#dbSlider .db-dots button.is-active{background:#f47721;width:22px;border-radius:6px}
+</style>
+<script>
+(function(){
+var box=document.getElementById('dbSlider');if(!box)return;
+var s=box.querySelectorAll('.db-slide'),d=document.getElementById('dbDots'),i=0,timer,x0=null;
+if(s.length<2){d.style.display='none';return;}
+for(var k=0;k<s.length;k++){(function(n){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','اسلاید '+(n+1));b.onclick=function(){go(n);start();};d.appendChild(b);})(k);}
+var dots=d.children;
+function go(n){s[i].classList.remove('is-active');dots[i].classList.remove('is-active');i=(n+s.length)%s.length;s[i].classList.add('is-active');dots[i].classList.add('is-active');}
+function start(){clearInterval(timer);timer=setInterval(function(){go(i+1);},5000);}
+box.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+box.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(dx<0?i+1:i-1);start();}x0=null;});
+go(0);start();
+})();
+</script>
+</div>
+<div id="container">
+<div id="content">
+<div class="post">
+<h2><a href="<-BlogPageLink->"><-BlogPageTitle-></a></h2>
+<div class="postbody">
+<div class="postcontent">
+<-BlogPageContent->
+<div class="clear"></div>
+</div>
+</div>
+</div>
+</div>
+<div id="sidebar">
+<BlogProfile>
+<div class="profile">
+<BlogPhoto><img src="<-BlogPhotoLink->" ></BlogPhoto>
+<-BlogAbout->
+</div>
+</BlogProfile>
+<div class="menu">
+<ul>
+<BlogProfileLinkBlock><li><a href="<-BlogProfileLink->">پروفایل مدیر وبلاگ</a></li></BlogProfileLinkBlock>
+<BlogEmailBlock><li><a href="mailto:<-BlogEmail->">پست الکترونیک</a></li></BlogEmailBlock>
+<li><a href="/posts/">عناوین نوشته ها</a></li>
+</ul>
+</div>
+<BlogLinksBlock>
+<div class="box">
+<h6>پیوندها</h6>
+<ul>
+<BlogLinks>
+<li><a href="<-LinkUrl->" target="_blank"><-LinkTitle-></a></li>
+</BlogLinks>
+</ul>
+</div>
+</BlogLinksBlock>
+<div class="custombox">
+<-BlogCustomHtml->
+<div class="clear"></div>
+</div>
+<div class="copyright">
+تمامی حقوق این سایت متعلق به شرکت دقیق بار می‌باشد و هرگونه کپی‌برداری پیگرد قانونی دارد.
+<img class="db-trust-symbol" src="https://uploadkon.ir/uploads/c1b727_26enamad-icon-text-color-blue-1024-768x768.png" alt="نماد اعتماد الکترونیکی">
+</div>
+</div>
+<div class="clear"></div>
+</div>
+</div>
+
+<div class="db-fixed-contact-bar" role="navigation" aria-label="تماس مستقیم با دفاتر دقیق بار">
+<a href="tel:02122131629" aria-label="تماس مستقیم با دفتر شمال"><span>☎ تماس مستقیم</span><span>دفتر شمال</span></a>
+<a href="tel:02144311218" aria-label="تماس مستقیم با دفتر غرب"><span>☎ تماس مستقیم</span><span>دفتر غرب</span></a>
+<a href="tel:02188015709" aria-label="تماس مستقیم با دفتر شرق"><span>☎ تماس مستقیم</span><span>دفتر شرق</span></a>
+</div>
+
+
+<style>
+/* کارت‌های تصویری بزرگ‌تر با قاب سفید؛ گالری خدمات و ناوگان */
+#db-gallery .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-gallery .db-gallery-grid{gap:16px!important;align-items:stretch!important}
+#db-gallery .db-gallery-card{position:relative!important;display:flex!important;min-width:0!important;width:100%!important;aspect-ratio:4/3!important;min-height:0!important;height:auto!important;overflow:hidden!important;padding:0!important;border:4px solid #fff!important;border-radius:18px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.16),0 0 0 1px rgba(79,90,46,.12)!important;isolation:isolate!important}
+#db-gallery .db-gallery-card img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;margin:0!important;padding:0!important;border:0!important;border-radius:12px!important;z-index:-2!important;transition:transform .35s ease!important}
+#db-gallery .db-gallery-card:after{content:""!important;display:block!important;position:absolute!important;inset:0!important;border-radius:12px!important;background:linear-gradient(180deg,rgba(15,22,14,0) 42%,rgba(15,22,14,.78) 100%)!important;z-index:-1!important}
+#db-gallery .db-gallery-card strong{display:block!important;width:100%!important;box-sizing:border-box!important;padding:14px 13px!important;color:#fff!important;font-size:14px!important;line-height:1.8!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important;text-align:right!important}
+#db-gallery .db-gallery-card:hover img{transform:scale(1.035)!important}
+#db-services .db-section-body{padding:18px!important;background:#f7f7f2!important}
+#db-services .db-services-grid{gap:16px!important;align-items:stretch!important}
+#db-services .db-service{padding:0 0 15px!important;overflow:hidden!important;border:4px solid #fff!important;border-radius:17px!important;background:#fff!important;box-shadow:0 5px 18px rgba(35,40,20,.12),0 0 0 1px rgba(79,90,46,.12)!important}
+#db-services .db-service .db-service-photo{display:block!important;width:100%!important;height:190px!important;max-width:none!important;object-fit:cover!important;object-position:center!important;margin:0 0 12px!important;padding:0!important;border:0!important;border-radius:12px 12px 0 0!important}
+#db-services .db-service .db-icon{margin-top:0!important}
+@media(max-width:700px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{gap:12px!important}#db-gallery .db-gallery-card{aspect-ratio:3/2!important;border-width:3px!important;border-radius:15px!important}#db-services .db-service .db-service-photo{height:165px!important}}
+@media(max-width:420px){#db-gallery .db-gallery-grid,#db-services .db-services-grid{grid-template-columns:1fr!important}#db-gallery .db-gallery-card{aspect-ratio:16/10!important}#db-services .db-service .db-service-photo{height:210px!important}}
+</style>
+
+
+<style>
+/* اندازه جمع‌وجور بخش همکاری؛ نمایش کامل نوشته‌های داخل تصاویر */
+#db-cooperation{max-width:900px!important;margin-right:auto!important;margin-left:auto!important}
+#db-cooperation .db-section-body{width:100%!important;min-width:0!important;padding:16px!important;overflow:hidden!important}
+#db-cooperation .db-cooperation-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;align-items:start!important;width:100%!important;max-width:100%!important}
+#db-cooperation .db-coop-card{display:flex!important;flex-direction:column!important;width:100%!important;min-width:0!important;max-width:100%!important;padding:0!important;margin:0!important;overflow:hidden!important;box-sizing:border-box!important;border:1px solid #e3e7d9!important;border-radius:13px!important;background:#fff!important}
+#db-cooperation .db-coop-photo{display:block!important;width:100%!important;height:210px!important;max-width:100%!important;max-height:210px!important;object-fit:contain!important;object-position:center!important;margin:0!important;padding:3px!important;border:0!important;border-radius:0!important;flex:none!important;background:#fff!important}
+#db-cooperation .db-coop-content{display:block!important;width:100%!important;min-width:0!important;box-sizing:border-box!important;padding:10px 11px 12px!important}
+#db-cooperation .db-coop-content h3{margin:0 0 5px!important;font-size:14px!important;line-height:1.8!important;overflow-wrap:anywhere!important}
+#db-cooperation .db-coop-content p{margin:0!important;font-size:12px!important;line-height:1.9!important;overflow-wrap:anywhere!important}
+@media(max-width:700px){#db-cooperation .db-cooperation-grid{grid-template-columns:1fr!important;gap:11px!important;max-width:430px!important;margin:0 auto!important}#db-cooperation .db-section-body{padding:12px!important}#db-cooperation .db-coop-photo{height:205px!important;max-height:205px!important}}
+@media(max-width:420px){#db-cooperation{max-width:100%!important}#db-cooperation .db-coop-photo{height:185px!important;max-height:185px!important}#db-cooperation .db-coop-content{padding:9px 11px 10px!important}#db-cooperation .db-coop-content h3{font-size:14px!important}}
+</style>
+
+<script>
+(function(){
+ document.addEventListener('click',function(e){
+  var link=e.target.closest('.db-fixed-contact-bar a[href="#db-office-contacts"]');
+  if(!link)return;
+  var target=document.querySelector('.db-contact-submenu#db-office-contacts');
+  if(!target)return;
+  var menu=target.closest('.db-hamburger');
+  if(menu)menu.open=true;
+  target.open=true;
+  setTimeout(function(){target.scrollIntoView({behavior:'smooth',block:'center'});},40);
+ });
+})();
+</script>
+
+<style>
+/* نمایش کامل تصویرهای بخش همکاری؛ بدون بریدن نوشته‌های داخل عکس */
+#db-cooperation .db-coop-photo{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:none!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+  aspect-ratio:auto!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  flex:0 0 auto!important;
+  background:#f4f4ef!important;
+}
+#db-cooperation .db-coop-card{overflow:hidden!important}
+</style>
+
+
+<script id="db-office-rotation-script">
+(function(){
+ function initOfficeRotation(){
+  var links=document.querySelectorAll('.db-rotating-contact');
+  if(!links.length) return;
+  var offices=[
+   {name:'دفتر شمال',phone:'02122131629'},
+   {name:'دفتر غرب',phone:'02144311218'},
+   {name:'دفتر شرق',phone:'02188015709'}
+  ];
+  links.forEach(function(link){
+   if(link.getAttribute('data-db-rotation-ready')==='1') return;
+   var name=link.querySelector('.db-office-copy strong');
+   var phone=link.querySelector('.db-office-copy small');
+   if(!name || !phone) return;
+   link.setAttribute('data-db-rotation-ready','1');
+   var index=0;
+   function showNext(){
+    index=(index+1)%offices.length;
+    var item=offices[index];
+    link.classList.add('is-changing');
+    window.setTimeout(function(){
+     link.href='tel:'+item.phone;
+     link.setAttribute('aria-label','تماس با '+item.name+'، '+item.phone);
+     name.textContent=item.name;
+     phone.textContent=item.phone;
+     link.classList.remove('is-changing');
+    },380);
+   }
+   window.setInterval(showNext,3000);
+  });
+ }
+ if(document.readyState==='loading'){
+  document.addEventListener('DOMContentLoaded',initOfficeRotation,{once:true});
+ }else{
+  initOfficeRotation();
+ }
+})();
+</script>
+</body>
+</html>
+</blog:PageTemplate>
