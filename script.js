@@ -1,25 +1,22 @@
 document.addEventListener("DOMContentLoaded", function () {
-
-  const slides = document.querySelectorAll(".db-slide");
+  const slides = document.querySelectorAll(".db-slider .db-slide");
   const dotsBox = document.getElementById("dbDots");
 
   if (!slides.length) return;
 
-  let currentSlide = 0;
+  let current = 0;
   let timer;
 
   if (dotsBox) {
     dotsBox.innerHTML = "";
 
-    slides.forEach((slide, index) => {
+    slides.forEach((slide, i) => {
       const dot = document.createElement("button");
-
       dot.type = "button";
       dot.className = "db-dot";
-      dot.setAttribute("aria-label", "تصویر " + (index + 1));
 
-      dot.addEventListener("click", function () {
-        showSlide(index);
+      dot.addEventListener("click", () => {
+        showSlide(i);
         startSlider();
       });
 
@@ -32,10 +29,13 @@ document.addEventListener("DOMContentLoaded", function () {
     : [];
 
   function showSlide(index) {
-    currentSlide = index;
+    current = index;
 
     slides.forEach((slide, i) => {
-      slide.classList.toggle("is-active", i === index);
+      slide.classList.remove("active", "is-active");
+      if (i === index) {
+        slide.classList.add("is-active");
+      }
     });
 
     dots.forEach((dot, i) => {
@@ -43,16 +43,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  function nextSlide() {
-    showSlide((currentSlide + 1) % slides.length);
-  }
-
   function startSlider() {
     clearInterval(timer);
-    timer = setInterval(nextSlide, 4000);
+    timer = setInterval(() => {
+      showSlide((current + 1) % slides.length);
+    }, 4000);
   }
 
   showSlide(0);
   startSlider();
-
 });
