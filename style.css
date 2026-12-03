@@ -1236,6 +1236,38 @@ body{
     max-width: 100% !important;
     object-fit: contain !important;
   }
+/* اصلاح نهایی چیدمان دو بخش در موبایل */
+@media screen and (max-width: 700px) {
 
+  #db-cooperation .db-cooperation-grid,
+  #db-reasons .db-reasons-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-auto-flow: row !important;
+    gap: 18px !important;
+    width: 100% !important;
+  }
+
+  #db-cooperation .db-coop-card,
+  #db-reasons .db-reason {
+    display: block !important;
+    grid-column: 1 / -1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  #db-cooperation .db-coop-photo,
+  #db-reasons .db-reason-photo {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    object-fit: contain !important;
+  }
+}
 }
 /* پایان بازطراحی ظاهری دقیق بار */
+
