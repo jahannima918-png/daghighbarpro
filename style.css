@@ -1531,3 +1531,85 @@ html {
 
 /* پایان طراحی پریمیوم دقیق بار */
 
+/* ===== DAGHIGH BAR CINEMATIC HEADER ===== */
+
+#headerbox {
+  position: relative !important;
+  isolation: isolate;
+  border-radius: 26px !important;
+  overflow: hidden !important;
+  box-shadow:
+    0 22px 55px rgba(20, 38, 25, .28),
+    0 0 0 1px rgba(212, 183, 117, .45) !important;
+}
+
+#dbSlider {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden !important;
+}
+
+#dbSlider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 25, 17, .08),
+      transparent 45%,
+      rgba(12, 25, 17, .25)
+    ),
+    linear-gradient(
+      0deg,
+      rgba(10, 23, 15, .38),
+      transparent 55%
+    );
+}
+
+#dbSlider .db-slide .db-banner-image {
+  filter: saturate(1.08) contrast(1.04);
+  transition:
+    transform 5s ease,
+    filter 1.2s ease !important;
+}
+
+#dbSlider .db-slide.is-active .db-banner-image {
+  transform: scale(1.045);
+  filter: saturate(1.16) contrast(1.07);
+}
+
+#dbDots {
+  position: relative;
+  z-index: 5;
+}
+
+#dbDots button {
+  width: 9px;
+  height: 9px;
+  border-radius: 20px;
+  border: 1px solid #fff !important;
+  background: rgba(255,255,255,.55) !important;
+  transition: all .3s ease !important;
+}
+
+#dbDots button.active {
+  width: 27px;
+  background: #e8bd72 !important;
+  box-shadow: 0 0 12px rgba(232,189,114,.6);
+}
+
+@media(max-width:700px) {
+  #headerbox {
+    border-radius: 17px !important;
+  }
+
+  #dbSlider .db-slide .db-banner-image {
+    filter: saturate(1.06) contrast(1.03);
+  }
+}
+
+/* ===== END CINEMATIC HEADER ===== */
+
