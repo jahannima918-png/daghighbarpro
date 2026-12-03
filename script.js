@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
     clearInterval(timer);
     timer = setInterval(() => {
       showSlide((current + 1) % slides.length);
-    }, 4000);
+    },8000);
   }
 
   showSlide(0);
