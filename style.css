@@ -1210,3 +1210,19 @@ body{
 }
 
 /* پایان بازطراحی ظاهری دقیق بار */
+@media(max-width:700px){
+
+  .db-cooperation-grid,
+  .db-reasons-grid{
+    display:grid !important;
+    grid-template-columns:1fr !important;
+    gap:15px !important;
+  }
+
+  .db-cooperation-grid > *,
+  .db-reasons-grid > *{
+    grid-column:auto !important;
+    width:100% !important;
+  }
+
+}
