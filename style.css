@@ -551,3 +551,91 @@ img { max-width: 100%; }
 @media (prefers-reduced-motion: reduce) {
   *, *:before, *:after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
 }
+/* ===== DAGHIGH BAR IMAGE & SLIDER FIX ===== */
+
+/* 1. نمایش کامل تصاویر کارت‌ها */
+.db-service-photo,
+.db-coop-photo,
+.db-reason-photo,
+.db-van-card img {
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  display: block !important;
+  background: #f3f5f0 !important;
+}
+
+/* تصاویر گالری */
+.db-gallery-card {
+  min-height: 0 !important;
+  height: auto !important;
+  background: #f3f5f0 !important;
+}
+
+.db-gallery-card img {
+  position: relative !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  z-index: 0 !important;
+}
+
+.db-gallery-card:after {
+  display: none !important;
+}
+
+.db-gallery-card strong {
+  position: relative !important;
+  display: block !important;
+  inset: auto !important;
+  padding: 12px 15px !important;
+  color: #18352b !important;
+  background: #fff !important;
+}
+
+/* 2. اصلاح اسلایدر هدر */
+#dbSlider .db-slide,
+.db-slider .db-slide {
+  display: none !important;
+  width: 100% !important;
+}
+
+#dbSlider .db-slide.is-active,
+.db-slider .db-slide.is-active {
+  display: block !important;
+}
+
+#dbSlider .db-slide .db-banner-image,
+.db-slider .db-slide .db-banner-image {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: 560px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+#dbSlider,
+.db-slider {
+  overflow: hidden !important;
+  width: 100% !important;
+}
+
+/* موبایل */
+@media(max-width:700px) {
+  #dbSlider .db-slide .db-banner-image,
+  .db-slider .db-slide .db-banner-image {
+    height: auto !important;
+    max-height: 360px !important;
+  }
+}
+
+/* ===== END IMAGE FIX ===== */
+
